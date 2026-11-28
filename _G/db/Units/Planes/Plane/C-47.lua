@@ -29,7 +29,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				} }
 		}, {
 			args = { 148 },
-			children = { 3, 1, 175 },
+			children = { 3, 1, 0 },
 			construction = {
 				durability = 8.7,
 				skin = "Aluminum"
@@ -56,6 +56,16 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			critical_damage = 2,
 			droppable = false
 		},
+		[0] = {
+			args = { 146 },
+			construction = {
+				durability = 2.2,
+				skin = "Aluminum"
+			},
+			critical_damage = 3,
+			damage_boundary = 0.1,
+			droppable = false
+		},
 		[9] = {
 			args = { 154 },
 			children = { 35 },
@@ -80,7 +90,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		},
 		[17] = {
 			args = { 166 },
-			children = { 176, 84 },
+			children = { 175, 84 },
 			construction = {
 				durability = 2.9,
 				skin = "Aluminum"
@@ -116,7 +126,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		},
 		[18] = {
 			args = { 160 },
-			children = { 177, 85 },
+			children = { 176, 85 },
 			construction = {
 				durability = 2.9,
 				skin = "Aluminum"
@@ -965,22 +975,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				} }
 		},
 		[175] = {
-			args = { 146 },
-			construction = {
-				durability = 2.2,
-				skin = "Aluminum"
-			},
-			critical_damage = 3,
-			damage_boundary = 0.1,
-			droppable = false
-		},
-		[176] = {
 			args = { -1 },
 			children = { 64, 67, 70 },
 			critical_damage = 1,
 			droppable = false
 		},
-		[177] = {
+		[176] = {
 			args = { -1 },
 			children = { 73, 76, 79 },
 			critical_damage = 1,
@@ -1014,11 +1014,11 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			FUSELAGE_RIGHT_SIDE = 10,
 			MTG_L = 17,
 			MTG_R = 18,
-			NOSE = 175,
+			NOSE_CENTER = 0,
 			NOSE_LEFT_SIDE = 1,
 			NOSE_RIGHT_SIDE = 2,
-			ROTOR_1 = 176,
-			ROTOR_2 = 177,
+			ROTOR_1 = 175,
+			ROTOR_2 = 176,
 			RUDDER_R = 54,
 			STABILIZER_L_IN = 47,
 			STABILIZER_L_OUT = 45,

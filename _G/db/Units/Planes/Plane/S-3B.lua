@@ -957,6 +957,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						C = { { "Arg", 118, "set", 1 } }
 					} },
 				Transition = { "Any", "Bailout" }
+			}, {
+				Sequence = { {
+						C = { { "Sleep", "for", 30 } }
+					}, {
+						C = { { "Arg", 38, "to", 1, "in", 3 } }
+					} },
+				Transition = { "Close", "Board" }
 			} },
 		Door1 = {
 			DuplicateOf = "Door0"

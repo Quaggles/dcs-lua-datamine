@@ -3,6 +3,11 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	AddPropAircraft = { {
 			control = "checkbox",
 			defValue = false,
+			id = "F4U_GroundStartWingsUnfolded",
+			label = "Ground start with wings unfolded"
+		}, {
+			control = "checkbox",
+			defValue = false,
 			id = "F4U_CustomGunsFiringPattern",
 			label = "Custom guns firing pattern"
 		}, {
@@ -85,7 +90,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			arg = 1013,
 			control = "comboList",
-			defValue = 2,
+			defValue = 9,
 			id = "F4U_CW_number_1",
 			label = "1st number",
 			values = { {
@@ -132,7 +137,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			arg = 1012,
 			control = "comboList",
-			defValue = 7,
+			defValue = 0,
 			id = "F4U_CW_number_2",
 			label = "2nd number",
 			values = { {
@@ -179,7 +184,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			arg = 1011,
 			control = "comboList",
-			defValue = 4,
+			defValue = 6,
 			id = "F4U_CW_number_3",
 			label = "3rd number",
 			values = { {
@@ -502,10 +507,6 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			args = { 254 },
 			critical_damage = 2
 		},
-		[98] = {
-			args = { 143 },
-			critical_damage = 10
-		},
 		[99] = {
 			args = { 147 },
 			critical_damage = 10
@@ -554,6 +555,14 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			detachable = {
 				shape = "F4U-1D_Damage_Wing_R"
 			}
+		},
+		[166] = {
+			args = { 269 },
+			critical_damage = 2
+		},
+		[167] = {
+			args = { 270 },
+			critical_damage = 2
 		}
 	},
 	DamageParts = { "F4U-1D_Damage_Wing_R", "F4U-1D_Damage_Wing_L", "F4U-1D_Damage_Tail" },
@@ -1886,34 +1895,67 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			},
 			[3] = {
 				lights = { {
-						argument = 190,
-						typename = "argumentlight"
+						lights = { {
+								argument = 190,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					}, {
-						argument = 191,
-						typename = "argumentlight"
+						lights = { {
+								argument = 191,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					}, {
-						argument = 192,
-						typename = "argumentlight"
+						lights = { {
+								argument = 192,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					} },
 				typename = "collection"
 			},
 			[4] = {
 				lights = { {
-						argument = 88,
-						typename = "argumentlight"
+						lights = { {
+								argument = 88,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
+					}, {
+						lights = { {
+								argument = 88,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
+					}, {
+						lights = { {
+								argument = 194,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					} },
 				typename = "collection"
 			},
 			[5] = {
 				lights = { {
-						argument = 200,
-						typename = "argumentlight"
+						lights = { {
+								argument = 200,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					}, {
-						argument = 201,
-						typename = "argumentlight"
+						lights = { {
+								argument = 201,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					}, {
-						argument = 202,
-						typename = "argumentlight"
+						lights = { {
+								argument = 202,
+								typename = "argumentlight"
+							} },
+						typename = "collection"
 					} },
 				typename = "collection"
 			},
@@ -2093,21 +2135,21 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					connect = true,
 					default = 124,
 					modulation = "AM",
-					name = "Channel 1"
+					name = "Channel A"
 				}, {
 					default = 121,
 					modulation = "AM",
-					name = "Channel 2"
+					name = "Channel B"
 				}, {
 					default = 122,
 					modulation = "AM",
-					name = "Channel 3"
+					name = "Channel C"
 				}, {
 					default = 123,
 					modulation = "AM",
-					name = "Channel 4"
+					name = "Channel D"
 				} },
-			name = "ARC-5",
+			name = "ARC-5 T-23",
 			range = { {
 					max = 150,
 					min = 100
@@ -2142,6 +2184,20 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					name = "Navigation Channel 6"
 				} },
 			name = "ARR-2",
+			range = { {
+					max = 150,
+					min = 100
+				}, {
+					max = 390,
+					min = 220
+				} }
+		}, {
+			channels = { {
+					default = 124,
+					modulation = "AM",
+					name = "T-19 Frequency"
+				} },
+			name = "ARC-5 T-19",
 			range = { {
 					max = 150,
 					min = 100

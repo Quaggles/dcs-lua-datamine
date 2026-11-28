@@ -1,6 +1,40 @@
 _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	AOA_take_off = 0.174,
 	AddPropAircraft = { {
+			control = "checkbox",
+			defValue = false,
+			id = "SecondOxygenConverter",
+			label = "Second 10-litre oxygen converter",
+			playerOnly = true
+		}, {
+			control = "comboList",
+			defValue = 0,
+			id = "ALE39Jammers",
+			label = "ALE-39 jammer cartridges (replace flares, then chaff)",
+			playerOnly = true,
+			values = { {
+					dispName = "0",
+					id = 0
+				}, {
+					dispName = "10",
+					id = 10
+				}, {
+					dispName = "20",
+					id = 20
+				}, {
+					dispName = "30",
+					id = 30
+				}, {
+					dispName = "40",
+					id = 40
+				}, {
+					dispName = "50",
+					id = 50
+				}, {
+					dispName = "60",
+					id = 60
+				} }
+		}, {
 			control = "spinbox",
 			defValue = 100,
 			id = "Quality",
@@ -1237,7 +1271,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				}, {
 					CLSID = "{CAE48299-A294-4bad-8EE6-89EFC5DCDF00}",
 					arg_value = 0,
-					attach_point_oriented = true,
+					attach_point_oriented = false,
 					attach_point_position = <4>{ 0, 0, 0.005 },
 					connector_name = ""
 				}, {
@@ -2123,7 +2157,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				}, {
 					CLSID = "{CAE48299-A294-4bad-8EE6-89EFC5DCDF00}",
 					arg_value = 0,
-					attach_point_oriented = true,
+					attach_point_oriented = false,
 					attach_point_position = <table 4>,
 					connector_name = ""
 				}, {
@@ -2160,6 +2194,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					CLSID = "{AGM_62_I}",
 					arg_value = 0,
 					attach_point_oriented = true,
+					attach_point_position = { 0, 0, 0 },
+					connector_name = "PYLON2"
+				}, {
+					CLSID = "{C40A1E3A-DD05-40D9-85A4-217729E37FAE}",
+					arg_value = 0,
+					attach_point_oriented = false,
 					attach_point_position = { 0, 0, 0 },
 					connector_name = "PYLON2"
 				}, {
@@ -2672,6 +2712,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					connector_name = "PYLON3"
 				}, {
 					CLSID = "",
+					arg_value = 0,
+					attach_point_oriented = true,
+					attach_point_position = { 0, 0, 0 },
+					connector_name = "PYLON3"
+				}, {
+					CLSID = "{AWW-13}",
 					arg_value = 0,
 					attach_point_oriented = true,
 					attach_point_position = { 0, 0, 0 },
@@ -3489,7 +3535,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				}, {
 					CLSID = "{CAE48299-A294-4bad-8EE6-89EFC5DCDF00}",
 					arg_value = 0,
-					attach_point_oriented = true,
+					attach_point_oriented = false,
 					attach_point_position = <table 4>,
 					connector_name = ""
 				}, {
@@ -3544,6 +3590,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					CLSID = "{AGM_62_I}",
 					arg_value = 0,
 					attach_point_oriented = true,
+					attach_point_position = { 0, 0, 0 },
+					connector_name = "PYLON4"
+				}, {
+					CLSID = "{C40A1E3A-DD05-40D9-85A4-217729E37FAE}",
+					arg_value = 0,
+					attach_point_oriented = false,
 					attach_point_position = { 0, 0, 0 },
 					connector_name = "PYLON4"
 				}, {
@@ -4423,7 +4475,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				}, {
 					CLSID = "{CAE48299-A294-4bad-8EE6-89EFC5DCDF00}",
 					arg_value = 0,
-					attach_point_oriented = true,
+					attach_point_oriented = false,
 					attach_point_position = <table 4>,
 					connector_name = ""
 				}, {
@@ -4548,7 +4600,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	SpecificCallnames = {
 		USA = { { "Raygun", "Raygun" }, { "Heartless", "Heartless" }, { "Viceroy", "Viceroy" }, { "Cupcake", "Cupcake" }, { "Fighting Tiger", "Fighting Tiger" }, { "Flying Ace", "Flying Ace" }, { "Buckeye", "Buckeye" }, { "Goldplate", "Goldplate" }, { "Phoenix", "Phoenix" }, { "Electron", "Electron" }, { "Rustler", "Rustler" }, { "Vixen", "Vixen" }, { "Jackal", "Jackal" }, { "Milestone", "Milestone" }, { "Devil", "Devil" } }
 	},
-	TACAN_AA = true,
+	TACAN = true,
 	TakeOffRWCategories = { {
 			Name = "AircraftCarrier With Catapult"
 		} },
@@ -4597,16 +4649,16 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	_file = "./CoreMods/aircraft/A-6E/Entry/A-6E.lua",
 	_origin = "A-6E AI by Heatblur Simulations",
 	air_refuel_receptacle_pos = { 5.711, 0.968, 0 },
-	attribute = { 1, 1, 6, "Redacted", "Battleplanes", "Tankers", "Refuelable", "All", "NonAndLightArmoredUnits", "NonArmoredUnits", "Air", "Planes", "Battle airplanes" },
+	attribute = { 1, 1, 6, "Redacted", "Battleplanes", "Tankers", "Refuelable", "Datalink", "All", "NonAndLightArmoredUnits", "NonArmoredUnits", "Air", "Planes", "Battle airplanes" },
 	average_fuel_consumption = 0.83,
 	bank_angle_max = 60,
 	brakeshute_name = 0,
 	chaff_flare_dispenser = { {
 			dir = { 0, -1, 0 },
-			pos = { -5.142, -0.474, 0.14 }
+			pos = { -5.142, -0.474, -0.14 }
 		}, {
 			dir = { 0, -1, 0 },
-			pos = { -5.142, -0.474, -0.14 }
+			pos = { -5.142, -0.474, 0.14 }
 		} },
 	crew_members = { {
 			can_be_playable = true,
@@ -4702,7 +4754,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			},
 			[7] = {
 				lights = { {
-						argument = 195,
+						argument = 197,
 						connector = "Point_Beacon_Tail",
 						proto = <6>{
 							angle_max = 0.78539816339745,
@@ -4720,7 +4772,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						range = 20,
 						typename = "RotatingBeacon"
 					}, {
-						argument = 197,
+						argument = 195,
 						connector = "Point_Beacon_L",
 						proto = <table 6>,
 						range = 20,
@@ -5013,17 +5065,17 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		} },
 	passivCounterm = {
 		CMDS_Edit = true,
-		CMDS_Incrementation = 15,
+		CMDS_Incrementation = 10,
 		SingleChargeTotal = 60,
 		chaff = {
 			chargeSz = 1,
 			default = 30,
-			increment = 15
+			increment = 10
 		},
 		flare = {
 			chargeSz = 1,
 			default = 30,
-			increment = 15
+			increment = 10
 		},
 		preferred_flare_kind = 2
 	},

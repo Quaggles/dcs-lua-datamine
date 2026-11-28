@@ -144,12 +144,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		[35] = {
 			args = { 510 },
 			critical_damage = 6,
-			deps_cells = { 37, 214 }
+			deps_cells = { 37, 225 }
 		},
 		[36] = {
 			args = { 571 },
 			critical_damage = 6,
-			deps_cells = { 38, 214 }
+			deps_cells = { 38, 225 }
 		},
 		[37] = {
 			args = { 513 },
@@ -273,125 +273,169 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			critical_damage = 2
 		},
 		[185] = {
-			critical_damage = 4
+			args = { 565 },
+			critical_damage = 1
 		},
 		[186] = {
+			critical_damage = 4
+		},
+		[187] = {
 			args = { 594 },
 			critical_damage = 2
 		},
-		[187] = {
+		[188] = {
 			args = { 595 },
 			critical_damage = 2
 		},
-		[188] = {
+		[189] = {
+			args = { 566 },
+			critical_damage = 1
+		},
+		[190] = {
 			args = { 596 },
 			critical_damage = 6
 		},
-		[189] = {
+		[191] = {
 			args = { 597 },
 			critical_damage = 6
 		},
-		[190] = {
+		[192] = {
 			args = { 522 },
 			critical_damage = 3
 		},
-		[191] = {
+		[193] = {
 			args = { 523 },
 			critical_damage = 3
 		},
-		[192] = {
+		[194] = {
 			args = { 521 },
 			critical_damage = 3
 		},
-		[193] = {
+		[195] = {
 			args = { 524 },
 			critical_damage = 3
 		},
-		[194] = {
+		[196] = {
 			args = { 557 },
 			critical_damage = 4
 		},
-		[195] = {
+		[197] = {
 			args = { 561 },
 			critical_damage = 4
 		},
-		[196] = {
+		[198] = {
 			args = { 558 },
 			critical_damage = 4
 		},
-		[197] = {
+		[199] = {
 			args = { 562 },
 			critical_damage = 4
 		},
-		[198] = {
+		[200] = {
 			args = { 559 },
 			critical_damage = 4
 		},
-		[199] = {
+		[201] = {
 			args = { 563 },
 			critical_damage = 4
 		},
-		[200] = {
+		[202] = {
 			args = { 555 },
 			critical_damage = 2
 		},
-		[201] = {
+		[203] = {
+			args = { 546 },
+			critical_damage = 2
+		},
+		[204] = {
 			args = { 545 },
 			critical_damage = 2
 		},
-		[202] = {
+		[205] = {
+			args = { 547 },
+			critical_damage = 2
+		},
+		[206] = {
 			args = { 554 },
 			critical_damage = 3
 		},
-		[203] = {
+		[207] = {
 			args = { 553 },
 			critical_damage = 3
 		},
-		[204] = {
+		[208] = {
+			args = { 551 },
+			critical_damage = 3
+		},
+		[209] = {
+			args = { 550 },
+			critical_damage = 3
+		},
+		[210] = {
 			args = { 560 },
 			critical_damage = 4
 		},
-		[205] = {
+		[211] = {
 			args = { 564 },
 			critical_damage = 4
 		},
-		[206] = {
+		[212] = {
 			args = { 556 },
 			critical_damage = 2
 		},
-		[207] = {
+		[213] = {
 			args = { 569 },
 			critical_damage = 1
 		},
-		[208] = {
+		[214] = {
 			args = { 570 },
 			critical_damage = 1
 		},
-		[209] = {
+		[215] = {
 			args = { 577 },
 			critical_damage = 1
 		},
-		[210] = {
+		[216] = {
 			args = { 578 },
 			critical_damage = 1
 		},
-		[211] = {
+		[217] = {
+			args = { 542 },
+			critical_damage = 2
+		},
+		[218] = {
+			args = { 543 },
+			critical_damage = 2
+		},
+		[219] = {
+			args = { 544 },
+			critical_damage = 2
+		},
+		[220] = {
 			args = { 567 },
 			critical_damage = 1
 		},
-		[212] = {
+		[221] = {
 			args = { 552 },
 			critical_damage = 1
 		},
-		[213] = {
+		[222] = {
 			args = { 568 },
 			critical_damage = 1
 		},
-		[214] = {
+		[223] = {
+			args = { 514 },
+			critical_damage = 15
+		},
+		[224] = {
+			args = { 515 },
+			critical_damage = 15
+		},
+		[225] = {
 			args = { 548 },
 			critical_damage = 3
 		},
-		[215] = {
+		[226] = {
 			args = { 549 },
 			critical_damage = 3
 		},
@@ -409,70 +453,81 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			CABIN_LEFT_SIDE = 4,
 			CABIN_RIGHT_SIDE = 5,
 			COCKPIT = 3,
+			COUNTERMEASURES = 185,
 			CREW_1 = 90,
 			CREW_2 = 91,
-			DASHBOARD_PILOT = 186,
-			DASHBOARD_RIO = 187,
-			EJECTION_SEAT_PILOT = 188,
-			EJECTION_SEAT_RIO = 189,
+			DASHBOARD_PILOT = 187,
+			DASHBOARD_RIO = 188,
+			ECM_DUCKTAIL = 189,
+			EJECTION_SEAT_PILOT = 190,
+			EJECTION_SEAT_RIO = 191,
 			ELEVATOR_L = 51,
 			ELEVATOR_R = 52,
 			ENGINE_L = 11,
-			ENGINE_L_INTAKE = 190,
-			ENGINE_L_UPPER = 191,
+			ENGINE_L_INTAKE = 192,
+			ENGINE_L_UPPER = 193,
 			ENGINE_R = 12,
-			ENGINE_R_INTAKE = 192,
-			ENGINE_R_UPPER = 193,
-			F110_FRONT_L = 194,
-			F110_FRONT_R = 195,
-			F110_MID_L = 196,
-			F110_MID_R = 197,
-			F110_REAR_L = 198,
-			F110_REAR_R = 199,
+			ENGINE_R_INTAKE = 194,
+			ENGINE_R_UPPER = 195,
+			F110_FRONT_L = 196,
+			F110_FRONT_R = 197,
+			F110_MID_L = 198,
+			F110_MID_R = 199,
+			F110_REAR_L = 200,
+			F110_REAR_R = 201,
 			FIN_L_CENTER = 41,
 			FIN_L_TOP = 39,
 			FIN_R_CENTER = 42,
 			FIN_R_TOP = 40,
 			FLAP_L = 37,
 			FLAP_R = 38,
-			FRONT_PHOENIX = 200,
+			FRONT_PHOENIX = 202,
 			FRONT_WHEEL = 83,
-			FUEL_TANK_FRONT = 201,
+			FUEL_TANK_CENTR = 203,
+			FUEL_TANK_FRONT = 204,
+			FUEL_TANK_REAR = 205,
 			FUSELAGE_LEFT_SIDE = 9,
 			FUSELAGE_RIGHT_SIDE = 10,
 			FUSELAGE_TOP = 99,
-			GUN_AMMO = 202,
-			GUN_BARELLS = 203,
+			GUN_AMMO = 206,
+			GUN_BARELLS = 207,
 			HOOK = 98,
+			INTAKE_RAMPS_LEFT = 208,
+			INTAKE_RAMPS_RIGHT = 209,
 			KEEL_L = 43,
 			KEEL_R = 44,
 			LEFT_WHEEL = 84,
 			NOSE_CENTER = 0,
 			NOSE_CENTR = 0,
-			NOZZLE_L = 204,
-			NOZZLE_R = 205,
+			NOZZLE_L = 210,
+			NOZZLE_R = 211,
 			PYLONL = 86,
 			PYLONR = 87,
-			REAR_PHOENIX = 206,
+			REAR_PHOENIX = 212,
 			RIGHT_WHEEL = 85,
 			RUDDER_L = 53,
 			RUDDER_R = 54,
-			RWR_NACELLE_L = 207,
-			RWR_NACELLE_R = 208,
-			RWR_TAIL_L = 209,
-			RWR_TAIL_R = 210,
-			TACAN = 211,
-			TCS = 212,
-			UHF_IFF = 213,
+			RWR_NACELLE_L = 213,
+			RWR_NACELLE_R = 214,
+			RWR_TAIL_L = 215,
+			RWR_TAIL_R = 216,
+			SPINE_LINES_01 = 217,
+			SPINE_LINES_02 = 218,
+			SPINE_LINES_03 = 219,
+			TACAN = 220,
+			TCS = 221,
+			UHF_IFF = 222,
 			WHEEL_F = 83,
 			WHEEL_L = 84,
 			WHEEL_R = 85,
-			WING_FUEL_TANK_L = 214,
-			WING_FUEL_TANK_R = 215,
+			WINGBOX_LEFT = 223,
+			WINGBOX_RIGHT = 224,
+			WING_FUEL_TANK_L = 225,
+			WING_FUEL_TANK_R = 226,
 			WING_L = 35,
 			WING_L_OUT = 23,
 			WING_R = 36,
-			collision_belly = 185
+			collision_belly = 186
 		}
 	},
 	DamageParts = {
@@ -2187,6 +2242,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -2218,6 +2276,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -2244,6 +2305,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -2275,6 +2339,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -2301,6 +2368,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -2332,6 +2402,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -2358,6 +2431,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -2389,6 +2465,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -2547,6 +2626,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -2588,6 +2670,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -2633,6 +2718,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -2674,6 +2762,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -2798,6 +2889,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -2951,6 +3051,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 7
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 7
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 7
 						}, {
@@ -3100,6 +3209,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -3253,6 +3371,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 7
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 7
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 7
 						}, {
@@ -3314,6 +3441,111 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						}, {
 							loadout = { "{AIM_54C_Mk60}" },
 							station = 6
+						}, {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 7
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 7
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 7
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 7
+						}, {
+							loadout = { "{BRU3242_LAU10}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-82}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-82AIR}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-82SE}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 BDU-45}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 BDU-45B}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK81 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK82 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_BDU45 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_BDU45B 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_BDU33 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK82AIR 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK82SE 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK83 3R}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK83AIR 3R}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK20 2R}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_CBU99 2R}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-83}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-83AIR}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-12}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-16}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-20}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 CBU-99}" },
+							station = 7
+						}, {
+							loadout = { "{BRU3242_ADM141}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-10}" },
+							station = 7
+						}, {
+							loadout = { "{BRU3242_3*BDU33}" },
+							station = 7
+						}, {
+							loadout = { "<CLEAN>" },
+							station = 7
 						}, {
 							loadout = { "{SHOULDER AIM_54A_Mk47 L}" },
 							station = 2
@@ -3461,6 +3693,175 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 7
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-10}" },
+							station = 7
+						}, {
+							loadout = { "{BRU3242_3*BDU33}" },
+							station = 7
+						}, {
+							loadout = { "<CLEAN>" },
+							station = 7
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk47 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk60 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk47 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk60 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk47 R}" },
+							station = 9
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk60 R}" },
+							station = 9
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk47 R}" },
+							station = 9
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk60 R}" },
+							station = 9
+						} }
+				}, {
+					CLSID = "{F14-CATM7F3}",
+					Cx_gain = 0.125,
+					arg = 600,
+					arg_value = 1,
+					connector = "WEP_Sparrow_Indent_F_L",
+					forbidden = { {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 7
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 7
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 7
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 7
+						}, {
+							loadout = { "{BRU3242_LAU10}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-82}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-82AIR}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-82SE}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 BDU-45}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 BDU-45B}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK81 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK82 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_BDU45 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_BDU45B 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_BDU33 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK82AIR 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK82SE 4}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK83 3R}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK83AIR 3R}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_MK20 2R}" },
+							station = 7
+						}, {
+							loadout = { "{MAK79_CBU99 2R}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-83}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-83AIR}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-12}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-16}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-20}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 CBU-99}" },
+							station = 7
+						}, {
+							loadout = { "{BRU3242_ADM141}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 7
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 7
 						}, {
@@ -3530,6 +3931,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 7
 						} }
@@ -3569,6 +3973,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 7
 						} }
@@ -3606,6 +4013,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -3650,6 +4060,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -3690,6 +4103,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -3734,6 +4150,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -3774,6 +4193,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -3818,6 +4240,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 7
 						} }
@@ -3855,6 +4280,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -3896,6 +4324,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 7
 						} }
@@ -3935,6 +4366,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 7
 						} }
@@ -3972,6 +4406,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4016,6 +4453,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4056,6 +4496,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4112,6 +4555,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4164,6 +4610,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
@@ -4247,6 +4696,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4287,6 +4739,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4343,6 +4798,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4395,6 +4853,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4451,6 +4912,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4505,6 +4969,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4545,6 +5012,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4601,6 +5071,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4653,6 +5126,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4709,6 +5185,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 5
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
 							loadout = { "{BRU3242_ADM141}" },
 							station = 5
 						}, {
@@ -4743,6 +5225,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4799,6 +5284,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 5
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
 							loadout = { "{BRU3242_ADM141}" },
 							station = 5
 						}, {
@@ -4833,6 +5324,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -4913,6 +5407,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -4991,6 +5488,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -5029,7 +5529,16 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 4
 						}, {
 							loadout = { "{MAK79_MK81 4}" },
@@ -5099,6 +5608,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -5126,7 +5638,16 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 4
 						}, {
 							loadout = { "{MAK79_MK81 4}" },
@@ -5196,6 +5717,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -5223,7 +5747,16 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 4
 						}, {
 							loadout = { "{MAK79_MK81 4}" },
@@ -5293,6 +5826,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -5320,7 +5856,16 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 4
 						}, {
 							loadout = { "{MAK79_MK81 4}" },
@@ -5390,6 +5935,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -5489,10 +6037,22 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 6
+						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -5595,10 +6155,22 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 6
+						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -5701,10 +6273,22 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 6
+						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -5807,10 +6391,22 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 6
+						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -5926,10 +6522,22 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 6
+						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						} }
 				}, {
@@ -6026,10 +6634,22 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 6
+						}, {
 							loadout = { "{BRU3242_3*BDU33}" },
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -6498,6 +7118,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 6
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 6
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -6978,6 +7601,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -6988,6 +7617,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -7059,6 +7691,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 7
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 7
 						}, {
@@ -7097,6 +7735,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -7136,6 +7777,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{MAK79_MK81 4}" },
 							station = 7
 						}, {
@@ -7167,6 +7811,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -7194,6 +7844,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -7233,6 +7886,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{MAK79_MK81 4}" },
 							station = 7
 						}, {
@@ -7264,6 +7920,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -7291,6 +7953,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -7330,6 +7995,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{MAK79_MK81 4}" },
 							station = 7
 						}, {
@@ -7361,6 +8029,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -7388,6 +8062,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -7427,6 +8104,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 7
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 7
+						}, {
 							loadout = { "{MAK79_MK81 4}" },
 							station = 7
 						}, {
@@ -7458,6 +8138,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -7554,6 +8240,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -7564,6 +8259,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -7648,6 +8349,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 5
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 5
 						}, {
 							loadout = { "{MAK79_MK20 1L}" },
@@ -7744,6 +8454,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -7867,6 +8586,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -7877,6 +8605,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -7961,6 +8695,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 5
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 5
 						}, {
 							loadout = { "{MAK79_MK20 1L}" },
@@ -8057,6 +8800,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -8180,6 +8932,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -8190,6 +8951,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -8274,6 +9041,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 5
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 5
 						}, {
 							loadout = { "{MAK79_MK20 1L}" },
@@ -8370,6 +9146,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -8493,6 +9278,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -8503,6 +9297,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -8587,6 +9387,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 5
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 5
 						}, {
 							loadout = { "{MAK79_MK20 1L}" },
@@ -8683,6 +9492,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -8814,6 +9632,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -8824,6 +9651,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -8908,6 +9741,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 5
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 5
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 5
 						}, {
 							loadout = { "{MAK79_MK20 1L}" },
@@ -9004,6 +9846,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
 							station = 7
 						}, {
 							loadout = { "{BRU-32 GBU-10}" },
@@ -9431,6 +10282,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 7
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 7
 						} }
 				}, {}, {
 					CLSID = "{BRU3242_SUU25}",
@@ -9851,6 +10708,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
 							station = 4
 						}, {
@@ -9895,6 +10755,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -9943,6 +10806,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
 							station = 4
 						}, {
@@ -9987,6 +10853,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -10104,6 +10973,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -10116,7 +10994,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -10258,6 +11142,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -10270,7 +11163,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -10412,6 +11311,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -10424,7 +11332,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -10566,6 +11480,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -10578,7 +11501,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -10777,6 +11706,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 MK-84}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
 							loadout = { "{BRU-32 GBU-10}" },
 							station = 4
 						}, {
@@ -10789,7 +11727,182 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 4
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
+							station = 4
+						}, {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 5
+						}, {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 6
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 6
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk47 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk60 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk47 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk60 L}" },
+							station = 2
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk47 R}" },
+							station = 9
+						}, {
+							loadout = { "{SHOULDER AIM_54A_Mk60 R}" },
+							station = 9
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk47 R}" },
+							station = 9
+						}, {
+							loadout = { "{SHOULDER AIM_54C_Mk60 R}" },
+							station = 9
+						} }
+				}, {
+					CLSID = "{F14-CATM7F3}",
+					Cx_gain = 0.125,
+					arg = 600,
+					arg_value = 1,
+					connector = "WEP_Sparrow_Indent_F_R",
+					forbidden = { {
+							loadout = { "{AIM_54A_Mk47}" },
+							station = 4
+						}, {
+							loadout = { "{AIM_54A_Mk60}" },
+							station = 4
+						}, {
+							loadout = { "{AIM_54C_Mk47}" },
+							station = 4
+						}, {
+							loadout = { "{AIM_54C_Mk60}" },
+							station = 4
+						}, {
+							loadout = { "{BRU3242_2*LAU10 R}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-82}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-82AIR}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-82SE}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 BDU-45}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 BDU-45B}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK81 4}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK82 4}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_BDU45 4}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_BDU45B 4}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_BDU33 4}" },
+							station = 4
+						}, {
+							loadout = { "{BRU3242_3*BDU33}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK82AIR 4}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK82SE 4}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK83 3L}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK83AIR 3L}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-83}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-83AIR}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-12}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-16}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-20}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 CBU-99}" },
+							station = 4
+						}, {
+							loadout = { "{BRU3242_ADM141}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 MK-84}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-38}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-10}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_MK20 2L}" },
+							station = 4
+						}, {
+							loadout = { "{MAK79_CBU99 2L}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24}" },
+							station = 4
+						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 4
+						}, {
+							loadout = { "<CLEAN>" },
+							station = 4
+						}, {
+							loadout = { "{F14-ECA}" },
 							station = 4
 						}, {
 							loadout = { "{AIM_54A_Mk47}" },
@@ -10876,6 +11989,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						} }
@@ -10915,6 +12031,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						} }
@@ -10952,6 +12071,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -10996,6 +12118,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -11038,6 +12163,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -11078,6 +12206,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -11125,6 +12256,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -11167,6 +12301,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						} }
@@ -11206,6 +12343,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						} }
@@ -11243,6 +12383,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11287,6 +12430,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
 							station = 4
 						}, {
@@ -11327,6 +12473,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -11371,6 +12520,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -11411,6 +12563,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -11455,6 +12610,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11468,6 +12626,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -11512,6 +12673,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{F14-TARPS}" },
 							station = 6
 						}, {
@@ -11552,6 +12716,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11599,6 +12766,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11612,6 +12782,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11659,6 +12832,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11672,6 +12848,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11719,6 +12898,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11732,6 +12914,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11779,6 +12964,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11792,6 +12980,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11851,6 +13042,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
 							station = 4
 						}, {
@@ -11896,6 +13090,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11909,6 +13106,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -11956,6 +13156,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BELLY AIM-7E}" },
 							station = 4
 						}, {
@@ -11969,6 +13172,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -12016,6 +13222,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BRU-32 GBU-12}" },
 							station = 6
 						}, {
@@ -12023,6 +13232,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 6
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 6
 						}, {
 							loadout = { "{BELLY AIM-7E}" },
@@ -12038,6 +13253,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -12085,6 +13303,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BRU-32 GBU-12}" },
 							station = 6
 						}, {
@@ -12092,6 +13313,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 6
 						}, {
 							loadout = { "{BRU-32 MK-84}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_2B}" },
+							station = 6
+						}, {
+							loadout = { "{BRU-32 GBU_31_V_4B}" },
 							station = 6
 						}, {
 							loadout = { "{BELLY AIM-7E}" },
@@ -12107,6 +13334,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{BRU3242_2*LAU10 R}" },
@@ -12154,6 +13384,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BRU-32 GBU-12}" },
 							station = 6
 						}, {
@@ -12173,6 +13406,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -12217,6 +13453,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BRU-32 GBU-24}" },
 							station = 6
 						}, {
+							loadout = { "{BRU-32 GBU-24E}" },
+							station = 6
+						}, {
 							loadout = { "{BRU-32 GBU-12}" },
 							station = 6
 						}, {
@@ -12236,6 +13475,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 4
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 4
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 4
 						}, {
 							loadout = { "{F14-TARPS}" },
@@ -12310,6 +13552,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -12341,6 +13586,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -12367,6 +13615,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -12398,6 +13649,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -12424,6 +13678,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -12455,6 +13712,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },
@@ -12481,6 +13741,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							loadout = { "{BELLY AIM-7P}" },
 							station = 4
 						}, {
+							loadout = { "{F14-CATM7F3}" },
+							station = 4
+						}, {
 							loadout = { "<CLEAN>" },
 							station = 4
 						}, {
@@ -12512,6 +13775,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 							station = 7
 						}, {
 							loadout = { "{BELLY AIM-7P}" },
+							station = 7
+						}, {
+							loadout = { "{F14-CATM7F3}" },
 							station = 7
 						}, {
 							loadout = { "<CLEAN>" },

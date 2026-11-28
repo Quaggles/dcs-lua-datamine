@@ -931,6 +931,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						C = { { "Arg", 323, "to", 0, "in", 10 } }
 					} },
 				Transition = { "Board", "Open" }
+			}, {
+				Sequence = { {
+						C = { { "Sleep", "for", 5 } }
+					}, {
+						C = { { "Arg", 323, "to", 1, "in", 5 } }
+					} },
+				Transition = { "Close", "Board" }
 			} },
 		Door1 = { {
 				Sequence = { {

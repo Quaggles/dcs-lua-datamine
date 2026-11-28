@@ -1,6 +1,6 @@
 _G["launcher"]["{AN_APG_78}"] = {
 	CLSID = "{AN_APG_78}",
-	Cx_pil = 0.000244140625,
+	Cx_pil = 0.01122,
 	Elements = { {
 			ShapeName = "ah-64d_radar"
 		} },

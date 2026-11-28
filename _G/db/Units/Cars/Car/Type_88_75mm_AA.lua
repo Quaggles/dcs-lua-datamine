@@ -1,4 +1,4 @@
-_G["db"]["Units"]["Cars"]["Car"]["#Index"] = <1>{
+_G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	Countries = { "Japan" },
 	DetectionRange = 10000,
 	DisplayName = "AAA 75mm Type 88 Flak",
@@ -10,7 +10,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = <1>{
 	Sensors = {
 		OPTIC = { "long-range air defence optics" }
 	},
-	ThreatRange = 3500,
+	ThreatRange = 7800,
 	WS = { {
 			LN = { {
 					BR = { {
@@ -54,9 +54,6 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = <1>{
 	Waypoint_Custom_Panel = true,
 	_file = "./CoreMods/tech/M3 WWII PTO units/Database/Japan ground units/db_units_cars.lua",
 	_origin = "World War II PTO Units by Magnitude 3 LLC",
-	_replace_origin_ = {
-		["World War II PTO Units by Magnitude 3 LLC"] = <table 1>
-	},
 	animation_arguments = {
 		alarm_state = -1
 	},

@@ -6,11 +6,13 @@ _G["launcher"]["LAU-105"] = {
 			ShapeName = "lau-105"
 		} },
 	Picture = "lau-105.png",
-	Weight = 18,
-	_file = "Scripts/Database/db_weapons_data.lua",
-	_unique_resource_name = "weapons.containers.lau-105",
+	Weight = 74,
+	Weight_Empty = 74,
+	_file = "./CoreMods/aircraft/AircraftWeaponPack/aim9_family.lua",
+	_origin = "AircraftWeaponPack",
 	attribute = { 4, 4, 32, "Redacted" },
-	displayName = "LAU-105",
+	category = 6,
+	displayName = "DRA - 2 x LAU-105",
 	name = "lau-105",
 	wsTypeOfWeapon = { 0, 0, 0, "Redacted" }
 }

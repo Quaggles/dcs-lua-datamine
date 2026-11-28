@@ -219,11 +219,11 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 			area_name = "MK51_STARBOARD_BOFOR_011"
 		}, {
 			area_arg = { 248, 249, 250, 252, 254, 255 },
-			area_life = 150,
+			area_life = 250,
 			area_name = "ISLAND_P1"
 		}, {
 			area_arg = { 246, 247, 251 },
-			area_life = 150,
+			area_life = 250,
 			area_name = "ISLAND_P2"
 		}, {
 			area_arg = { 237, 238, 239, 243, 244, 245 },
@@ -231,27 +231,27 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 				connector = "FIRE_003",
 				size = 0.5
 			},
-			area_life = 150,
+			area_life = 250,
 			area_name = "ISLAND_P3"
 		}, {
 			area_arg = { 240, 241, 242, 253 },
-			area_life = 150,
+			area_life = 250,
 			area_name = "ISLAND_P4"
 		}, {
 			area_arg = 236,
-			area_life = 150,
+			area_life = 250,
 			area_name = "ISLAND_P5"
 		}, {
 			area_arg = 225,
-			area_life = 150,
+			area_life = 250,
 			area_name = "ELEVATOR_01"
 		}, {
 			area_arg = 267,
-			area_life = 150,
+			area_life = 250,
 			area_name = "ELEVATOR_02"
 		}, {
 			area_arg = 226,
-			area_life = 150,
+			area_life = 250,
 			area_name = "ELEVATOR_03"
 		}, {
 			area_arg = 261,
@@ -259,87 +259,99 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 				connector = "FIRE_007",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_FRONT_P1"
+			area_life = 250,
+			area_name = "PALUBA_FRONT_P1",
+			belongsToRunway = true
 		}, {
 			area_arg = 261,
 			area_fire = {
 				connector = "FIRE_007",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_FRONT_P2"
+			area_life = 250,
+			area_name = "PALUBA_FRONT_P2",
+			belongsToRunway = true
 		}, {
 			area_arg = 260,
 			area_fire = {
 				connector = "FIRE_008",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_FRONT_P3"
+			area_life = 250,
+			area_name = "PALUBA_FRONT_P3",
+			belongsToRunway = true
 		}, {
 			area_arg = 260,
 			area_fire = {
 				connector = "FIRE_009",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_FRONT_P4"
+			area_life = 250,
+			area_name = "PALUBA_FRONT_P4",
+			belongsToRunway = true
 		}, {
 			area_arg = 259,
 			area_fire = {
 				connector = "FIRE_000",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_FRONT_P5"
+			area_life = 250,
+			area_name = "PALUBA_FRONT_P5",
+			belongsToRunway = true
 		}, {
 			area_arg = 259,
 			area_fire = {
 				connector = "FIRE_000",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_FRONT_P6"
+			area_life = 250,
+			area_name = "PALUBA_FRONT_P6",
+			belongsToRunway = true
 		}, {
 			area_arg = 258,
-			area_life = 150,
-			area_name = "PALUBA_REAR_P1"
+			area_life = 250,
+			area_name = "PALUBA_REAR_P1",
+			belongsToRunway = true
 		}, {
 			area_arg = 258,
-			area_life = 150,
-			area_name = "PALUBA_REAR_P2"
+			area_life = 250,
+			area_name = "PALUBA_REAR_P2",
+			belongsToRunway = true
 		}, {
 			area_arg = 257,
-			area_life = 150,
-			area_name = "PALUBA_REAR_P3"
+			area_life = 250,
+			area_name = "PALUBA_REAR_P3",
+			belongsToRunway = true
 		}, {
 			area_arg = { 257, 315 },
-			area_life = 150,
-			area_name = "PALUBA_REAR_P4"
+			area_life = 250,
+			area_name = "PALUBA_REAR_P4",
+			belongsToRunway = true
 		}, {
 			area_arg = 256,
 			area_fire = {
 				connector = "FIRE_001",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_REAR_P5"
+			area_life = 250,
+			area_name = "PALUBA_REAR_P5",
+			belongsToRunway = true
 		}, {
 			area_arg = { 256, 315 },
 			area_fire = {
 				connector = "FIRE_001",
 				size = 0.5
 			},
-			area_life = 150,
-			area_name = "PALUBA_REAR_P6"
+			area_life = 250,
+			area_name = "PALUBA_REAR_P6",
+			belongsToRunway = true
 		}, {
 			area_arg = 273,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P1"
 		}, {
 			area_arg = 272,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P2"
 		}, {
 			area_arg = 271,
@@ -347,27 +359,27 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 				connector = "FIRE_002",
 				size = 0.5
 			},
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P3"
 		}, {
 			area_arg = 270,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P4"
 		}, {
 			area_arg = 269,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P5"
 		}, {
 			area_arg = 268,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P6"
 		}, {
 			area_arg = 267,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P7"
 		}, {
 			area_arg = 266,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P8"
 		}, {
 			area_arg = 265,
@@ -375,15 +387,15 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 				connector = "FIRE_005",
 				size = 0.5
 			},
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P9"
 		}, {
 			area_arg = 264,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P10"
 		}, {
 			area_arg = 263,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P11"
 		}, {
 			area_arg = 262,
@@ -391,43 +403,43 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 				connector = "FIRE_004",
 				size = 0.5
 			},
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_TOP_P12"
 		}, {
 			area_arg = 284,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P1"
 		}, {
 			area_arg = 285,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P2"
 		}, {
 			area_arg = 283,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P3"
 		}, {
 			area_arg = 282,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P4"
 		}, {
 			area_arg = 281,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P5"
 		}, {
 			area_arg = 280,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P6"
 		}, {
 			area_arg = 279,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P7"
 		}, {
 			area_arg = 278,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P8"
 		}, {
 			area_arg = 277,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P9"
 		}, {
 			area_arg = 276,
@@ -435,15 +447,15 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 				connector = "FIRE_005",
 				size = 0.5
 			},
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P10"
 		}, {
 			area_arg = 275,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P11"
 		}, {
 			area_arg = 274,
-			area_life = 150,
+			area_life = 250,
 			area_name = "HULL_BOTTOM_P12"
 		}, {
 			area_arg = 286,
@@ -895,7 +907,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 			area_name = "20MM_070"
 		} },
 	DeckLevel = 19.27,
-	DetectionRange = 25000,
+	DetectionRange = 50000,
 	DisplayName = "Essex Class Carrier 1944",
 	DisplayNameShort = "CV-11",
 	Elevators = { {
@@ -1827,6 +1839,18 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						} },
 					depends_on_unit = 16,
 					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_SM_001",
+							pos = {}
+						} },
+					PL = { {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 16,
+					sensor = {}
 				} },
 			angles = { { 2.4434609527921, 0.17453292519943, -0.17453292519943, 1.221730476396 } },
 			area = "127MM_SM_001",
@@ -1850,6 +1874,18 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						}, {
 							shell_name = {}
 						}, {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 16,
+					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_SM_002",
+							pos = {}
+						} },
+					PL = { {
 							shell_name = {}
 						}, {
 							shell_name = {}
@@ -1885,6 +1921,18 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						} },
 					depends_on_unit = 17,
 					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_SM_003",
+							pos = {}
+						} },
+					PL = { {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 17,
+					sensor = {}
 				} },
 			angles = { { 2.4434609527921, 0.61086523819802, -0.17453292519943, 1.221730476396 } },
 			area = "127MM_SM_003",
@@ -1908,6 +1956,18 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						}, {
 							shell_name = {}
 						}, {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 17,
+					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_SM_004",
+							pos = {}
+						} },
+					PL = { {
 							shell_name = {}
 						}, {
 							shell_name = {}
@@ -1940,6 +2000,21 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						}, {
 							shell_name = {}
 						}, {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 18,
+					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_TM_001_L",
+							pos = {}
+						}, {
+							connector_name = "pnt_127mm_TM_001_R",
+							pos = {}
+						} },
+					PL = { {
 							shell_name = {}
 						}, {
 							shell_name = {}
@@ -1979,6 +2054,21 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						} },
 					depends_on_unit = 18,
 					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_TM_002_L",
+							pos = {}
+						}, {
+							connector_name = "pnt_127mm_TM_002_R",
+							pos = {}
+						} },
+					PL = { {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 18,
+					sensor = {}
 				} },
 			angles = { { 2.2689280275926, 0.5235987755983, 0.34906585039887, 1.221730476396 }, { 0.5235987755983, 0, 0.087266462599716, 1.221730476396 }, { 0, -2.2689280275926, -0.087266462599716, 1.221730476396 } },
 			angles_mech = { { 3.1415926535898, 2.2689280275926, 0.78539816339745, 1.221730476396 }, { 2.2689280275926, 0.5235987755983, 0.34906585039887, 1.221730476396 }, { 0.5235987755983, 0, 0.087266462599716, 1.221730476396 }, { 0, -2.2689280275926, -0.087266462599716, 1.221730476396 }, { -2.2689280275926, -3.1415926535898, 0.78539816339745, 1.221730476396 } },
@@ -2012,6 +2102,21 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						} },
 					depends_on_unit = 19,
 					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_TM_003_L",
+							pos = {}
+						}, {
+							connector_name = "pnt_127mm_TM_003_R",
+							pos = {}
+						} },
+					PL = { {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 19,
+					sensor = {}
 				} },
 			angles = { { 3.1415926535898, 0.78539816339745, 0.17453292519943, 1.221730476396 }, { -0.78539816339745, -2.3561944901923, -0.087266462599716, 1.221730476396 }, { -2.3561944901923, -3.1415926535898, 0.34906585039887, 1.221730476396 } },
 			angles_mech = { { 3.1415926535898, 0.78539816339745, 0.17453292519943, 1.221730476396 }, { 0.78539816339745, -0.78539816339745, 1.0471975511966, 1.221730476396 }, { -0.78539816339745, -2.3561944901923, -0.087266462599716, 1.221730476396 }, { -2.3561944901923, -3.1415926535898, 0.34906585039887, 1.221730476396 } },
@@ -2039,6 +2144,21 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 						}, {
 							shell_name = {}
 						}, {
+							shell_name = {}
+						}, {
+							shell_name = {}
+						} },
+					depends_on_unit = 19,
+					sensor = {}
+				}, {
+					BR = { {
+							connector_name = "pnt_127mm_TM_004_L",
+							pos = {}
+						}, {
+							connector_name = "pnt_127mm_TM_004_R",
+							pos = {}
+						} },
+					PL = { {
 							shell_name = {}
 						}, {
 							shell_name = {}
@@ -3380,7 +3500,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 			area = "20MM_054",
 			center = "CENTER_20MM_054",
 			drawArgument1 = 65,
-			drawArgument2 = 65,
+			drawArgument2 = 66,
 			omegaY = 0.5235987755983,
 			omegaZ = 0.5235987755983,
 			pidY = <table 3>,
@@ -4640,8 +4760,8 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 			reference_angle_Z = 0.17453292519943
 		},
 		maxTargetDetectionRange = 60000,
-		radar_type = 103,
-		searchRadarFrequencies = { { 50000000, 54000000 }, { 2000000000, 2200000000 } },
+		radar_type = 104,
+		searchRadarFrequencies = { { 195000000, 205000000 }, { 2900000000, 3100000000 } },
 		searchRadarMaxElevation = 1.0471975511966
 	},
 	Waypoint_Custom_Panel = true,
@@ -4650,7 +4770,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 	X_tail = -95,
 	_file = "./CoreMods/tech/M3 WWII PTO units/Database/Essex/db_ships.lua",
 	_origin = "World War II PTO Units by Magnitude 3 LLC",
-	airFindDist = 25000,
+	airFindDist = 50000,
 	airWeaponDist = 15000,
 	animation_arguments = {
 		arresting_wires = { 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914 },
@@ -4675,7 +4795,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 	chassis = {},
 	distFindObstacles = 1048,
 	draft = 11,
-	economy_distance = 26000,
+	economy_distance = 26100000,
 	economy_velocity = 8.417,
 	enablePlayerCanDrive = false,
 	encyclopediaAnimation = {
@@ -4918,18 +5038,18 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 		} },
 	life = 5300,
 	mapclasskey = "P0091000065",
-	mass = 47120000,
+	mass = 37000000,
 	max_velocity = 16.83,
 	numParking = 32,
 	propeller_omega_max = 5000,
-	race_distance = 13000,
+	race_distance = 13000000,
 	race_velocity = 16.83,
 	radar1_period = 13.33,
 	radar2_period = 9.5,
 	radar3_period = 7.5,
 	sensor = {
 		max_alt_finding_target = 20000,
-		max_range_finding_target = 60000,
+		max_range_finding_target = 50000,
 		min_alt_finding_target = 0,
 		min_range_finding_target = 0,
 		pos = { 15, 43, 12 }

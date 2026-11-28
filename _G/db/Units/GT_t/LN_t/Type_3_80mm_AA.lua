@@ -15,7 +15,7 @@ _G["db"]["Units"]["GT_t"]["LN_t"]["Type_3_80mm_AA"] = {
 			shell_name = {}
 		} },
 	distanceMax = 10800,
-	max_trg_alt = 6800,
+	max_trg_alt = 4080,
 	reactionTime = 5,
 	sensor = {}
 }

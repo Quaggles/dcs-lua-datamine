@@ -1,4 +1,4 @@
-_G["db"]["Units"]["Cars"]["Car"]["#Index"] = <1>{
+_G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	CanopyGeometry = {
 		azimuth = {},
 		elevation = {}
@@ -276,9 +276,6 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = <1>{
 	Waypoint_Custom_Panel = true,
 	_file = "./CoreMods/tech/M3 WWII PTO units/Database/Japan ground units/db_units_cars.lua",
 	_origin = "World War II PTO Units by Magnitude 3 LLC",
-	_replace_origin_ = {
-		["World War II PTO Units by Magnitude 3 LLC"] = <table 1>
-	},
 	animation_arguments = {
 		alarm_state = -1,
 		rollers_rotation = {

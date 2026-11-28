@@ -542,7 +542,10 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
 				}, {
 					CLSID = "{CBC29BFE-3D24-4C64-B81D-941239D12249}",
-					arg_value = 0.5
+					arg_value = 0.6,
+					attach_point_position = { 0, -0.105, 0 },
+					attach_point_rotation = { 0, 0, 0.75 },
+					connector = "hardpoint_APU_170-2"
 				} },
 			Number = 2,
 			Order = 2,
@@ -1128,7 +1131,10 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
 				}, {
 					CLSID = "{CBC29BFE-3D24-4C64-B81D-941239D12249}",
-					arg_value = 0.5
+					arg_value = 0.6,
+					attach_point_position = { 0, -0.105, 0 },
+					attach_point_rotation = { 0, 0, 0.75 },
+					connector = "hardpoint_APU_170-10"
 				} },
 			Number = 10,
 			Order = 10,

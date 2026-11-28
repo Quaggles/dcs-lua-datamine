@@ -45,6 +45,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		},
 		fire_on_march = false,
 		maxTargetDetectionRange = 10000,
+		radar_rotation_type = 1,
 		radar_type = 104,
 		searchRadarFrequencies = { { 12000000000, 18000000000 } },
 		searchRadarMaxElevation = 1.3962634015955

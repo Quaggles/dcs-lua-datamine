@@ -42,15 +42,15 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	mapclasskey = "P0091000212",
 	shape_table_data = { {
 			classname = "lLandVehicle",
-			desrt = "atz60_tank_crashed",
+			desrt = "atz60_tank_p_1",
 			file = "atz60_tank",
 			life = 6,
 			name = "atz60_tank",
 			positioning = "BYNORMAL",
 			username = "ATZ-60_TANK"
 		}, {
-			file = "atz60_tank_crashed",
-			name = "atz60_tank_crashed"
+			file = "atz60_tank_p_1",
+			name = "atz60_tank_p_1"
 		} },
 	snd = {
 		engine_pitch = { {}, {}, {} },
@@ -71,6 +71,6 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		fire_size = 1.9,
 		fire_time = 1500,
 		shape = "atz60_tank",
-		shape_dstr = "atz60_tank_crashed"
+		shape_dstr = "atz60_tank_p_1"
 	}
 }

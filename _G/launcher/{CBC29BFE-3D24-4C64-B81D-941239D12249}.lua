@@ -5,8 +5,9 @@ _G["launcher"]["{CBC29BFE-3D24-4C64-B81D-941239D12249}"] = {
 	Elements = { {
 			ShapeName = "APU-73"
 		}, {
-			Position = { 0, -0.178, 0 },
-			ShapeName = "R-73"
+			ShapeName = "R-73",
+			attach_point_connector = "Point Pilon",
+			connector_name = "Point Pilon"
 		} },
 	NatoName = "(AA-11)",
 	Picture = "r73.png",
