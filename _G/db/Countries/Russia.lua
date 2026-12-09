@@ -1568,6 +1568,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "Invisible FARP"
 				}, {
 					Name = "Zell"
+				}, {
+					Name = "F104 ZELL Platform"
 				} }
 		},
 		LTAvehicles = {
@@ -1761,6 +1763,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "Christen Eagle II"
 				}, {
 					Name = "F-100D"
+				}, {
+					Name = "F-104G"
 				}, {
 					Name = "F-15ESE"
 				}, {

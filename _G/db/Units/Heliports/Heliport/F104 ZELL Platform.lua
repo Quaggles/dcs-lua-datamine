@@ -1,0 +1,30 @@
+_G["db"]["Units"]["Heliports"]["Heliport"]["#Index"] = {
+	DisplayName = "F104 ZELL Platform",
+	Life = 500,
+	Name = "F104 ZELL Platform",
+	Rate = 100,
+	SeaObject = false,
+	ShapeName = "F-104G_ZELL_PLATFORM",
+	_file = "./CoreMods/aircraft/F-104/ZELL.lua",
+	_origin = "F-104 Assets by Aerges",
+	attribute = { 5, 9 },
+	category = "Heliport",
+	classname = "lZELL",
+	enablePlayerCanDrive = false,
+	isPutToWater = false,
+	mapclasskey = "ZEL",
+	numParking = 1,
+	positioning = "ONLYHEIGTH",
+	shape_table_data = { {
+			classname = "lZELL",
+			desrt = "self",
+			file = "F-104G_ZELL_PLATFORM",
+			life = 500,
+			name = "F-104G_ZELL_PLATFORM",
+			positioning = "ONLYHEIGTH",
+			username = "F104 ZELL Platform"
+		} },
+	subCategory = "PointTakeOff",
+	swapped_names = true,
+	type = "F104 ZELL Platform"
+}

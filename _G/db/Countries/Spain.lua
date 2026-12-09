@@ -1280,6 +1280,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "Invisible FARP"
 				}, {
 					Name = "Zell"
+				}, {
+					Name = "F104 ZELL Platform"
 				} }
 		},
 		LTAvehicles = {
@@ -1341,6 +1343,10 @@ _G["db"]["Countries"]["#Index"] = {
 					out_of_service = 40000
 				}, {
 					Name = "FW-190A8",
+					in_service = 0,
+					out_of_service = 40000
+				}, {
+					Name = "F-104G",
 					in_service = 0,
 					out_of_service = 40000
 				}, {
