@@ -1,7 +1,7 @@
 _G["launcher"]["{GD_F100_275_GAL_TANK_R}"] = {
 	CLSID = "{GD_F100_275_GAL_TANK_R}",
 	Capacity = 832.7,
-	Cx_pil = 0.0015,
+	Cx_pil = 0.0011,
 	Elements = { {
 			ShapeName = "GD_F100_TANK_275_R"
 		} },

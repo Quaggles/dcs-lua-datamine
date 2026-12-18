@@ -132,6 +132,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "M92_10Ft_Container"
 				}, {
 					Name = "l118"
+				}, {
+					Name = "l118_unfolded"
 				} }
 		},
 		Cars = {
@@ -333,8 +335,6 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "L118_Unit"
 				}, {
 					Name = "tacr2a"
-				}, {
-					Name = "LARC-V"
 				}, {
 					Name = "ES44AH"
 				}, {
@@ -1136,6 +1136,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "HarborTug"
 				}, {
 					Name = "Ship_Tilde_Supply"
+				}, {
+					Name = "type23frigate"
 				} }
 		},
 		WWIIstructures = {

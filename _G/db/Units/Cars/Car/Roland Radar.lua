@@ -3,6 +3,92 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		azimuth = {},
 		elevation = {}
 	},
+	DM = { {
+			area_name = "Telo_VLD",
+			armour = {
+				width = 0.02
+			}
+		}, {
+			area_name = "Telo_NLD",
+			armour = {
+				width = 0.05
+			}
+		}, {
+			area_name = "Telo_VERH",
+			armour = {
+				width = 0.015
+			}
+		}, {
+			area_name = "Falshbort_Prav",
+			armour = {
+				width = 0.025
+			}
+		}, {
+			area_name = "Falshbort_Lev",
+			armour = {
+				width = 0.025
+			}
+		}, {
+			area_name = "Telo_BORT_Lev",
+			armour = {
+				width = 0.02
+			}
+		}, {
+			area_name = "Telo_BORT_Prav",
+			armour = {
+				width = 0.02
+			}
+		}, {
+			area_name = "Telo_ZAD",
+			armour = {
+				width = 0.02
+			}
+		}, {
+			area_name = "Telo_NIZ",
+			armour = {
+				width = 0.01
+			}
+		}, {
+			area_name = "Guslya_Prav",
+			armour = {
+				width = 0.04
+			}
+		}, {
+			area_name = "Guslya_Lev",
+			armour = {
+				width = 0.04
+			}
+		}, {
+			area_name = "Antena_1",
+			armour = {
+				width = 0.015
+			}
+		}, {
+			area_name = "Antena_2",
+			armour = {
+				width = 0.015
+			}
+		}, {
+			area_name = "Antena_BALKA_1",
+			armour = {
+				width = 0.015
+			}
+		}, {
+			area_name = "Antena_BALKA_2",
+			armour = {
+				width = 0.015
+			}
+		}, {
+			area_name = "Antena_KORPUS_1",
+			armour = {
+				width = 0.015
+			}
+		}, {
+			area_name = "Antena_KORPUS_2",
+			armour = {
+				width = 0.015
+			}
+		} },
 	DetectionRange = 35000,
 	DisplayName = "SAM Roland EWR",
 	DisplayNameShort = "Roland SR",
@@ -26,9 +112,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -41,9 +127,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -56,9 +142,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -71,9 +157,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -86,9 +172,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -101,9 +187,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -116,9 +202,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -131,9 +217,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -146,9 +232,9 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		}, {
 			LN = { {
 					ECM_K = 0.65,
@@ -161,30 +247,45 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 					type = 101
 				} },
 			angles = { { 3.1415926535898, -3.1415926535898, 0, 0.69813170079773 } },
+			center = "CENTER_TOWER",
 			omegaY = 3,
-			omegaZ = 3,
-			pos = { 0, 10, 0 }
+			omegaZ = 3
 		},
+		fire_on_march = false,
 		maxTargetDetectionRange = 35000,
-		radar_rotation_type = 0,
+		radar_rotation_type = 1,
 		radar_type = 104,
-		searchRadarFrequencies = { { 1000000000, 2000000000 } }
+		searchRadarFrequencies = { { 1000000000, 2000000000 } },
+		smoke = { "SMOKE_01", "SMOKE_02", "SMOKE_03", "SMOKE_04", "SMOKE_05", "SMOKE_06", "SMOKE_07", "SMOKE_08" }
 	},
 	Waypoint_Custom_Panel = true,
 	animation_arguments = {
 		locator_rotation = 11,
+		rollers_rotation = {
+			[12] = 1,
+			[14] = 1,
+			[61] = 2.54,
+			[62] = 2.54
+		},
 		transportaionStateArgsAndVals = { {}, {} }
 	},
 	armour_scheme = {
 		hull_azimuth = { {} },
-		hull_elevation = { {} },
+		hull_elevation = { { -90, 22, 1 }, { 22, 90, 0.6 } },
 		turret_azimuth = { {} },
 		turret_elevation = { {} }
 	},
 	attribute = { 2, 16, 101, "Redacted", "SAM SR", "RADAR_BAND1_FOR_ARM", "RADAR_BAND2_FOR_ARM", "All", "Ground Units", "Vehicles", "Ground vehicles", "NonAndLightArmoredUnits", "NonArmoredUnits", "Air Defence", "SAM related", "SAM elements" },
 	category = "Air Defence",
 	chassis = {},
+	defaultStartAlarmState = 2,
 	enablePlayerCanDrive = false,
+	encyclopediaAnimation = {
+		args = {
+			[3] = 1,
+			[11] = 0.225
+		}
+	},
 	mapclasskey = "P0091000083",
 	radar_rotation_period = 3,
 	sensor = {
@@ -204,7 +305,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	swapped_names = true,
 	swing_on_run = false,
 	tags = { "Air Defence", "Search & Track Radar" },
-	toggle_alarm_state_interval = 5,
+	toggle_alarm_state_interval = 60,
 	type = "Roland Radar",
 	visual = {
 		IR = {
@@ -217,6 +318,6 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		max_time_agony = 100,
 		min_time_agony = 10,
 		shape = "roland-rls",
-		shape_dstr = "Marder_p_1"
+		shape_dstr = "roland-rls_p_1"
 	}
 }

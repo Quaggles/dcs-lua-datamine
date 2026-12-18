@@ -170,7 +170,8 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	},
 	Waypoint_Custom_Panel = true,
 	animation_arguments = {
-		locator_rotation = 0
+		locator_rotation = 0,
+		markerlights = 32
 	},
 	armour_scheme = {
 		hull_azimuth = { {} },
@@ -185,7 +186,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	mapclasskey = "P0091000036",
 	maxDeviationPitch = 0.017453292519943,
 	maxDeviationRoll = 0.017453292519943,
-	radar_rotation_period = 10,
+	radar_rotation_period = 20,
 	sensor = {
 		height = 39,
 		max_alt_finding_target = 30000,
@@ -200,7 +201,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	type = "55G6 EWR",
 	visual = {
 		IR = {
-			coeffs = { { 0.035, 0.0012 }, { 0.0069, 0.0036, 4.8 }, { 0.31, 0.0044, 1.425 }, { 0.01, 0.0017 }, { 0.2, 0.0002 } }
+			coeffs = { { 0.035, 0.0012 }, { 0, 0 }, { 0.31, 0.0044, 1.425 }, { 0.01, 0.0017 }, { 0.2, 0.00019047619047619 } }
 		},
 		agony_explosion_size = 2,
 		fire_pos = { 0.7, 1, 0 },
@@ -209,6 +210,6 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		max_time_agony = 90,
 		min_time_agony = 10,
 		shape = "55g6",
-		shape_dstr = "Ural-375_p_1"
+		shape_dstr = "55g6_p_1"
 	}
 }

@@ -4,6 +4,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	CAS_min = 64,
 	CanopyGeometry = { -0.34202014332567, -0.58058609380733, -0.81915204428899, -0.23856595048166, 0.34202014332567 },
 	Categories = {},
+	Countries = {},
 	Damage = { {
 			args = { 150 },
 			critical_damage = 6,
@@ -12,8 +13,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			args = { 149, -1, -1, -1, -1, 147 },
 			children = { 1, 3, 0, 59 },
 			critical_damage = 6,
-			droppable = true
+			droppable = false
 		}, {
+			args = { 65 },
 			critical_damage = 3,
 			droppable = false
 		},
@@ -258,14 +260,14 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			droppable = false
 		}
 	},
-	DamageParts = { "SU-25-WING-R", "SU-25-WING-L", "SU-25-NOSE", "SU-25-TAIL" },
+	DamageParts = { "su-25-oblomok-wing-r", "su-25-oblomok-wing-l", "su-25-oblomok-nose", "su-25-oblomok-tail" },
 	DefaultTask = <1>{
 		Name = "CAS",
 		OldID = "CAS",
 		WorldID = 31
 	},
 	DisplayName = "Su-25",
-	EmptyWeight = "10099",
+	EmptyWeight = 10099,
 	Failures = { {
 			enable = false,
 			hh = 0,
@@ -335,19 +337,20 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			aft_gun_mount = false,
 			azimuth_initial = 0,
 			display_name = "GSh-30-2",
-			drop_cartridge = 0,
+			drop_cartridge = 203,
 			effective_fire_distance = 1800,
 			effects = { {
-					arg = 350,
-					attenuation = 2,
-					duration = 0.02,
-					light_pos = { 0.5, 0, 0 },
-					name = "FireEffect"
+					name = "FireEffect",
+					preset = "mig29"
 				}, {
-					name = "SmokeEffect"
+					add_speed = { 0, -15, 3 },
+					local_offset = { -1, 0.234, -0.249 },
+					name = "SmokeEffect",
+					preset = "mig29"
 				} },
-			ejector_dir = { -2, -5, 0 },
+			ejector_dir = { -5, 0, 0 },
 			ejector_pos = { -0.5, -0.5, 0 },
+			ejector_pos_connector = "ejector_1",
 			elevation_initial = 0,
 			gun = {
 				impulse_vec_rot = {
@@ -355,14 +358,15 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					y = 0,
 					z = 0
 				},
-				max_burst_length = 25,
+				max_burst_length = 112,
 				rates = { 2460, 350 },
 				recoil_coeff = 0.91,
 				trigger = {
 					name = "GunTrigger"
 				}
 			},
-			muzzle_pos = { 5.12, -1.233, -0.318 },
+			max_burst_length = 112,
+			muzzle_pos = { 3.11, -1.2, 0 },
 			muzzle_pos_connector = "Gun_point",
 			short_name = "GSh_30_2",
 			supply = {
@@ -500,11 +504,11 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						visual_effect_correction_rebound = 0.1
 					} }
 			},
-			supply_position = { 0, 0, 0 }
+			supply_position = { 0.4, 0.55, 0 }
 		} },
 	H_max = 10000,
 	HumanCockpit = true,
-	HumanCockpitPath = "./Mods/aircraft/Su-25A/Cockpit/KneeboardRight/",
+	HumanCockpitPath = "./Mods/aircraft/Su-25A/Cockpit/",
 	HumanCockpitPlugins = { {
 			_file = "./Mods/aircraft/NS430/entry.lua",
 			_origin = "NS430",
@@ -655,40 +659,46 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	M_max = 17350,
 	M_nominal = 12750,
 	Mach_max = 0.82,
-	MaxFuelWeight = "2835",
-	MaxHeight = "7000",
-	MaxSpeed = "980",
-	MaxTakeOffWeight = "17350",
+	MaxFuelWeight = 2835,
+	MaxHeight = 10000,
+	MaxSpeed = 975.6,
+	MaxTakeOffWeight = 17350,
 	Name = "Su-25",
 	Ny_max = 5.9,
 	Ny_max_e = 6.5,
 	Ny_min = -3,
 	Picture = "Su-25.png",
 	Pylons = { {
-			FiZ = -2,
-			Launchers = { {
-					CLSID = "{682A481F-0CB5-4693-A382-D00DD4A156D7}",
-					arg_value = 0.5
-				}, {
+			Launchers = <5>{ {
 					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B1}",
-					arg_value = 0.5
+					arg_value = 0,
+					attach_point_position = { -0.25, 0, 0 }
 				}, {
 					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B2}",
-					arg_value = 0.5
+					arg_value = 0,
+					attach_point_position = { -0.25, 0, 0 }
 				}, {
 					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B3}",
-					arg_value = 0.5
+					arg_value = 0,
+					attach_point_position = { -0.25, 0, 0 }
 				}, {
 					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B4}",
-					arg_value = 0.5
+					arg_value = 0,
+					attach_point_position = { -0.25, 0, 0 }
 				}, {
 					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B5}",
-					arg_value = 0.5
+					arg_value = 0,
+					attach_point_position = { -0.25, 0, 0 }
 				}, {
 					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B6}",
-					arg_value = 0.5
+					arg_value = 0,
+					attach_point_position = { -0.25, 0, 0 }
 				}, {
-					CLSID = "{R_60}"
+					CLSID = "{682A481F-0CB5-4693-A382-D00DD4A156D7}",
+					arg_value = 0
+				}, {
+					CLSID = "{R_60}",
+					arg_value = 0
 				} },
 			Number = 1,
 			Order = 1,
@@ -696,68 +706,96 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.958,
 			Y = -0.604,
 			Z = -5.149,
-			arg = 308
+			arg = 308,
+			arg_value = 1,
+			connector = "Point Pilon R-60_L",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
 				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
 				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
+					CLSID = "<CLEAN>",
+					arg_value = 1
 				} },
 			Number = 2,
 			Order = 2,
@@ -765,73 +803,105 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.827,
 			Y = -0.496,
 			Z = -4.383,
-			arg = 309
+			arg = 309,
+			arg_value = 0.5,
+			connector = "hardpoint-2",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
+				}, {
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
+				}, {
+					CLSID = "<CLEAN>",
+					arg_value = 1
+				}, {
+					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}",
+					arg_value = 0
 				}, {
 					CLSID = "{79D73885-0801-45a9-917F-C90FE1CE3DFC}",
 					arg_value = 0.5
 				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
-				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
-				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}"
+					CLSID = "{F75187EF-1D9E-4DA9-84B4-1A1A14A3973A}",
+					arg_value = 0
 				} },
 			Number = 3,
 			Order = 3,
@@ -839,73 +909,102 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.608,
 			Y = -0.465,
 			Z = -3.549,
-			arg = 310
+			arg = 310,
+			arg_value = 0.5,
+			connector = "hardpoint-3",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
+				}, {
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
+				}, {
+					CLSID = "<CLEAN>",
+					arg_value = 1
+				}, {
+					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}",
+					arg_value = 0
 				}, {
 					CLSID = "{79D73885-0801-45a9-917F-C90FE1CE3DFC}",
 					arg_value = 0.5
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
-				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
-				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}"
 				} },
 			Number = 4,
 			Order = 4,
@@ -913,76 +1012,105 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.398,
 			Y = -0.434,
 			Z = -2.776,
-			arg = 311
+			arg = 311,
+			arg_value = 0.5,
+			connector = "hardpoint-4",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
+				}, {
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
+				}, {
+					CLSID = "<CLEAN>",
+					arg_value = 1
+				}, {
+					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}",
+					arg_value = 0
+				}, {
+					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}",
+					arg_value = 0
 				}, {
 					CLSID = "{D4A8D9B9-5C45-42e7-BBD2-0E54F8308432}",
-					arg_value = 0.7,
-					connector = "hardpoint_AKU_58-5"
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
-				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
-				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}"
-				}, {
-					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}"
+					arg_value = 0.6
 				} },
 			Number = 5,
 			Order = 5,
@@ -990,76 +1118,105 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.125,
 			Y = -0.4,
 			Z = -2.018,
-			arg = 312
+			arg = 312,
+			arg_value = 0.5,
+			connector = "hardpoint-5",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
+				}, {
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
+				}, {
+					CLSID = "<CLEAN>",
+					arg_value = 1
+				}, {
+					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}",
+					arg_value = 0
+				}, {
+					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}",
+					arg_value = 0
 				}, {
 					CLSID = "{D4A8D9B9-5C45-42e7-BBD2-0E54F8308432}",
-					arg_value = 0.7,
-					connector = "hardpoint_AKU_58-6"
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
-				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
-				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}"
-				}, {
-					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}"
+					arg_value = 0.6
 				} },
 			Number = 6,
 			Order = 6,
@@ -1067,73 +1224,102 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.125,
 			Y = -0.4,
 			Z = 2.018,
-			arg = 314
+			arg = 314,
+			arg_value = 0.5,
+			connector = "hardpoint-6",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
+				}, {
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
+				}, {
+					CLSID = "<CLEAN>",
+					arg_value = 1
+				}, {
+					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}",
+					arg_value = 0
 				}, {
 					CLSID = "{79D73885-0801-45a9-917F-C90FE1CE3DFC}",
 					arg_value = 0.5
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
-				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
-				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{E92CBFE5-C153-11d8-9897-000476191836}"
 				} },
 			Number = 7,
 			Order = 7,
@@ -1141,75 +1327,101 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.398,
 			Y = -0.434,
 			Z = 2.776,
-			arg = 315
+			arg = 315,
+			arg_value = 0.5,
+			connector = "hardpoint-7",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
+				}, {
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
+				}, {
+					CLSID = "<CLEAN>",
+					arg_value = 1
+				}, {
+					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}",
+					arg_value = 0
 				}, {
 					CLSID = "{79D73885-0801-45a9-917F-C90FE1CE3DFC}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
-				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
-				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{E8D4652F-FD48-45B7-BA5B-2AE05BB5A9CF}"
-				}, {
-					CLSID = "{F75187EF-1D9E-4DA9-84B4-1A1A14A3973A}",
 					arg_value = 0.5
 				} },
 			Number = 8,
@@ -1218,68 +1430,96 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.608,
 			Y = -0.465,
 			Z = 3.549,
-			arg = 316
+			arg = 316,
+			arg_value = 0.5,
+			connector = "hardpoint-8",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
 			Launchers = { {
-					CLSID = "{B8M1_S8OM}"
+					CLSID = "B-8M1 - 20 S-8OFP2",
+					arg_value = 0
 				}, {
-					CLSID = "B-8M1 - 20 S-8OFP2"
+					CLSID = "{B8M1_S8OM}",
+					arg_value = 0
 				}, {
-					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}"
+					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}",
+					arg_value = 0
 				}, {
-					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}"
+					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}",
+					arg_value = 0
 				}, {
-					CLSID = "{SAB_250_200}"
+					CLSID = "{UB32A_S5KP}",
+					arg_value = 0
+				}, {
+					CLSID = "{UB32A_S5M}",
+					arg_value = 0
+				}, {
+					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}",
+					arg_value = 0
+				}, {
+					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}",
+					arg_value = 0
+				}, {
+					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}"
+				}, {
+					CLSID = "{0180F983-C14A-11d8-9897-000476191836}",
+					arg_value = 0
+				}, {
+					CLSID = "{S_25_O}",
+					arg_value = 0
+				}, {
+					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}",
+					arg_value = 0
+				}, {
+					CLSID = "{0511E528-EA28-4caf-A212-00D1408DF10A}",
+					arg_value = 0
+				}, {
+					CLSID = "{SAB_250_200}",
+					arg_value = 0
 				}, {
 					CLSID = "{29A828E2-C6BB-11d8-9897-000476191836}"
 				}, {
-					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}"
+					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}",
+					arg_value = 0
 				}, {
-					CLSID = "{FAB_250_M62}"
+					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}",
+					arg_value = 0
 				}, {
-					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}"
+					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_250_275_AO_1SCH}"
+					CLSID = "{3C612111-C7AD-476E-8A8E-2485812F4E5C}",
+					arg_value = 0
 				}, {
-					CLSID = "{37DCC01E-9E02-432F-B61D-10C166CA2798}"
+					CLSID = "{FB3CE165-BF07-4979-887C-92B87F13276B}",
+					arg_value = 0
 				}, {
-					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}"
+					CLSID = "{FAB_250_M62}",
+					arg_value = 0
 				}, {
-					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}"
+					CLSID = "{4203753F-8198-4E85-9924-6F8FF679F9FF}",
+					arg_value = 0
 				}, {
-					CLSID = "{RBK_500U_OAB_2_5RT}"
+					CLSID = "{RBK_250_275_AO_1SCH}",
+					arg_value = 0
 				}, {
-					CLSID = "{35B698AC-9FEF-4EC4-AD29-484A0085F62B}"
+					CLSID = "{7AEC222D-C523-425e-B714-719C0D1EB14D}",
+					arg_value = 0
 				}, {
-					CLSID = "{BD289E34-DF84-4C5E-9220-4B14C346E79D}"
+					CLSID = "{RBK_500U_OAB_2_5RT}",
+					arg_value = 0
 				}, {
-					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
-					arg_value = 0.5
+					CLSID = "{D5435F26-F120-4FA3-9867-34ACE562EF1B}",
+					arg_value = 0
 				}, {
 					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74881}",
-					arg_value = 0.5
+					arg_value = 0
 				}, {
-					CLSID = "{637334E4-AB5A-47C0-83A6-51B7F1DF3CD5}"
+					CLSID = "{96A7F676-F956-404A-AD04-F33FB2C74884}",
+					arg_value = 0
 				}, {
-					CLSID = "{UB32A_S5KP}"
-				}, {
-					CLSID = "{UB32A_S5M}"
-				}, {
-					CLSID = "{F72F47E5-C83A-4B85-96ED-D3E46671EE9A}"
-				}, {
-					CLSID = "{FC56DF80-9B09-44C5-8976-DCFAFF219062}"
-				}, {
-					CLSID = "{3858707D-F5D5-4bbb-BDD8-ABB0530EBC7C}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{A0648264-4BC0-4EE8-A543-D119F6BA4257}"
-				}, {
-					CLSID = "{S_25_O}"
-				}, {
-					CLSID = "{3DFB7320-AB0E-11d7-9897-000476191836}"
-				}, {
-					CLSID = "{0180F983-C14A-11d8-9897-000476191836}"
+					CLSID = "<CLEAN>",
+					arg_value = 1
 				} },
 			Number = 9,
 			Order = 9,
@@ -1287,43 +1527,25 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			X = -0.827,
 			Y = -0.496,
 			Z = 4.383,
-			arg = 317
+			arg = 317,
+			arg_value = 0.5,
+			connector = "hardpoint-9",
+			use_full_connector_position = true
 		}, {
-			FiZ = -2,
-			Launchers = { {
-					CLSID = "{682A481F-0CB5-4693-A382-D00DD4A156D7}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B1}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B2}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B3}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B4}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B5}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{D3F65166-1AB8-490f-AF2F-2FB6E22568B6}",
-					arg_value = 0.5
-				}, {
-					CLSID = "{R_60}"
-				} },
+			Launchers = <table 5>,
 			Number = 10,
 			Order = 10,
 			Type = 0,
 			X = -0.958,
 			Y = -0.604,
 			Z = 5.149,
-			arg = 318
+			arg = 318,
+			arg_value = 1,
+			connector = "Point Pilon R-60_R",
+			use_full_connector_position = true
 		} },
 	RCS = 7,
-	Rate = "40",
+	Rate = 40,
 	SFM_Data = {
 		aerodynamics = {
 			Cy0 = 0.1,
@@ -1359,7 +1581,135 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		RWR = "Abstract RWR"
 	},
 	Shape = "Su-25",
+	SnapViews = { { {
+				cockpit_version = 1,
+				hAngle = 0,
+				rollAngle = 0,
+				vAngle = -33,
+				viewAngle = 80,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			}, {
+				cockpit_version = 1,
+				hAngle = 26,
+				rollAngle = 0,
+				vAngle = -32.8,
+				viewAngle = 43,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			}, {
+				cockpit_version = 1,
+				hAngle = -3,
+				rollAngle = 0,
+				vAngle = -43,
+				viewAngle = 25,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = -0.205
+			}, {
+				cockpit_version = 1,
+				hAngle = -26,
+				rollAngle = 0,
+				vAngle = -35.3,
+				viewAngle = 49,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			}, {
+				cockpit_version = 1,
+				hAngle = 132,
+				rollAngle = 0,
+				vAngle = 12.5,
+				viewAngle = 88.5,
+				x_trans = 0.25,
+				y_trans = 0.008,
+				z_trans = -0.065
+			}, {
+				cockpit_version = 1,
+				hAngle = 0,
+				rollAngle = 0,
+				vAngle = -1.884,
+				viewAngle = 46.9,
+				x_trans = 0.079,
+				y_trans = 0,
+				z_trans = 0
+			}, {
+				cockpit_version = 1,
+				hAngle = -132,
+				rollAngle = 0,
+				vAngle = 12.5,
+				viewAngle = 88.5,
+				x_trans = 0.25,
+				y_trans = 0.008,
+				z_trans = 0.065
+			}, {
+				cockpit_version = 1,
+				hAngle = 63,
+				rollAngle = 0,
+				vAngle = 9,
+				viewAngle = 88.5,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			}, {
+				cockpit_version = 1,
+				hAngle = 0,
+				rollAngle = 0,
+				vAngle = 40,
+				viewAngle = 100,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			}, {
+				cockpit_version = 1,
+				hAngle = -63,
+				rollAngle = 0,
+				vAngle = 9,
+				viewAngle = 88.5,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			},
+			[13] = {
+				cockpit_version = 1,
+				hAngle = 0,
+				rollAngle = 0,
+				vAngle = -9.729,
+				viewAngle = 100,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			},
+			[14] = {
+				cockpit_version = 1,
+				hAngle = 0,
+				rollAngle = 0,
+				vAngle = -9.729,
+				viewAngle = 100,
+				x_trans = 0.079,
+				y_trans = 0.008,
+				z_trans = 0
+			}
+		} },
 	Tasks = { {
+			Name = "AFAC",
+			OldID = "AFAC",
+			WorldID = 16
+		}, {
+			Name = "SEAD",
+			OldID = "SEAD",
+			WorldID = 29
+		}, {
+			Name = "Anti-ship Strike",
+			OldID = "Antiship Strike",
+			WorldID = 30
+		}, <table 1>, {
+			Name = "Pinpoint Strike",
+			OldID = "Pinpoint Strike",
+			WorldID = 33
+		}, {
 			Name = "Ground Attack",
 			OldID = "Ground Attack",
 			WorldID = 32
@@ -1367,34 +1717,50 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			Name = "Runway Attack",
 			OldID = "Runway Attack",
 			WorldID = 34
-		}, {
-			Name = "Pinpoint Strike",
-			OldID = "Pinpoint Strike",
-			WorldID = 33
-		}, <table 1>, {
-			Name = "AFAC",
-			OldID = "AFAC",
-			WorldID = 16
-		}, {
-			Name = "Anti-ship Strike",
-			OldID = "Antiship Strike",
-			WorldID = 30
 		} },
 	V_land = 68,
 	V_max_h = 271,
 	V_max_sea_level = 292,
 	V_opt = 180,
 	V_take_off = 72,
+	ViewSettings = {
+		Arcade = {
+			AnglesDefault = { 0, -12 },
+			LocalPoint = { -27, 12, 0 }
+		},
+		Chase = {
+			AnglesDefault = { 180, -8 },
+			LocalPoint = { 0.6, 3.682, 0 }
+		},
+		Cockpit = { {
+				Allow360rotation = false,
+				CameraAngleLimits = { 200, -90, 90 },
+				CameraAngleRestriction = { false, 90, 0.5 },
+				CameraViewAngleLimits = { 20, 140 },
+				CockpitLocalPoint = { 3.352, 0.506, 0 },
+				EyePoint = { 0.05, 0.1, 0 },
+				ShoulderSize = 0.25,
+				limits_6DOF = {
+					roll = 90,
+					x = { -0.05, 0.6 },
+					y = { -0.3, 0.1 },
+					z = { -0.25, 0.25 }
+				}
+			},
+			CockpitAnchorPoint = { 3.352, 0.506, 0 }
+		}
+	},
 	Vy_max = 60,
 	Waypoint_Custom_Panel = true,
-	WingSpan = "14.35",
+	WingSpan = 14.35,
 	WorldID = 16,
-	_MAC_compatible = true,
-	_file = "Scripts/Database/planes\\Su-25.lua",
+	_file = "./CoreMods/aircraft/Su-25/Su-25.lua",
 	_file_flyable = "./Mods/aircraft/Su-25A/entry.lua",
+	_origin = "Su-25 AI",
 	_origin_flyable = "Su-25A by Eagle Dynamics",
 	attribute = { 1, 1, 6, "Redacted", "Battleplanes", "All", "NonAndLightArmoredUnits", "NonArmoredUnits", "Air", "Planes", "Battle airplanes" },
 	average_fuel_consumption = 0.4895,
+	bage = "dxgui/images/bage_FC.png",
 	bank_angle_max = 60,
 	bigParkingRamp = false,
 	brakeshute_name = 4,
@@ -1407,12 +1773,19 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		} },
 	country_of_origin = "USSR",
 	crew_members = { {
-			canopy_pos = { 0, 0, 0 },
+			canopy_ejection_no_smoke = true,
+			canopy_pos = { 3.319, 0.493, 0 },
 			drop_canopy_name = 34,
-			ejection_seat_name = 9,
-			pos = { 3.029, -0.092, 0 },
+			drop_parachute_name = "pilot_su25_parachute",
+			ejection_seat_name = 363,
+			pilot_name = 364,
+			pos = { 3.37, -0.01, 0 },
 			role = "pilot",
-			role_display_name = "Pilot"
+			role_display_name = "Pilot",
+			skeleton_crew_connector = "seat_pilot",
+			skeleton_crew_unit_name = "Pilot Default",
+			skeleton_ladder_connector = "ladder_pilot",
+			skeleton_seat_animation = "sit_pilot_su25"
 		} },
 	detection_range_max = 0,
 	engines_count = 2,
@@ -1421,14 +1794,14 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			elevation = 0,
 			exhaust_length_ab = 8.631,
 			exhaust_length_ab_K = 0.76,
-			pos = { -3.793, -0.391, -0.716 },
+			pos = { -3.806, -0.358, -0.73 },
 			smokiness_level = 0.3
 		}, {
 			diameter = 0.6,
 			elevation = 0,
 			exhaust_length_ab = 8.631,
 			exhaust_length_ab_K = 0.76,
-			pos = { -3.793, -0.391, 0.716 },
+			pos = { -3.806, -0.358, 0.73 },
 			smokiness_level = 0.3
 		} },
 	fires_pos = { { -3.084, -0.595, -0.112 }, { -1.003, 0.189, 2.237 }, { -1.618, 0.175, -2.408 }, { -0.82, 0.265, 2.774 }, { -0.82, 0.265, -2.774 }, { -0.82, 0.255, 4.274 }, { -0.82, 0.255, -4.274 }, { -2.87, -0.596, 0.754 }, { -2.87, -0.596, -0.754 }, { -1.573, 0.145, -2.172 }, { -1.924, -0.04, -1.934 } },
@@ -1437,6 +1810,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	has_differential_stabilizer = false,
 	has_speedbrake = true,
 	height = 4.8,
+	input_profile_entry = "su-25",
 	laserEquipment = {
 		laserDesignator = true,
 		laserRangefinder = true
@@ -1453,6 +1827,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						color = { 255, 201, 125, 0.3 },
 						connector = "MAIN_SPOT_PTR",
 						cooldown_t = 0.45,
+						exposure = { { 223, 0.65, 0.66, 1, 0 } },
 						intensity_max = 4000,
 						movable = true,
 						power_up_t = 0.9,
@@ -1465,6 +1840,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						color = { 255, 201, 125, 0.3 },
 						connector = "RESERV_SPOT_PTR",
 						cooldown_t = 0.45,
+						exposure = { { 213, 0.65, 0.66, 1, 0 } },
 						intensity_max = 4000,
 						movable = true,
 						power_up_t = 0.9,
@@ -1477,6 +1853,8 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						argument = 192,
 						color = { 1, 1, 1, 0.17 },
 						connector = "BANO_0",
+						exposure = { { 242, 0.99, 0.999, 1, 0 } },
+						movable = true,
 						range = 4.1,
 						typename = "omnilight"
 					}, {
@@ -1486,7 +1864,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						color = { 1, 0.05, 0.15, 0.17 },
 						connector = "BANO_1",
 						controller = "Strobe",
+						exposure = { { 223, 0.65, 0.66, 1, 0 } },
 						mode = 0,
+						movable = true,
 						period = 2.5,
 						phase_shift = 0,
 						power_up_t = 0.3,
@@ -1500,7 +1880,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						color = { 0, 0.894, 0.6, 0.17 },
 						connector = "BANO_2",
 						controller = "Strobe",
+						exposure = { { 213, 0.65, 0.66, 1, 0 } },
 						mode = 0,
+						movable = true,
 						period = 2.5,
 						phase_shift = 0.5,
 						power_up_t = 0.3,
@@ -1518,6 +1900,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						color = { 255, 201, 125, 0.12 },
 						connector = "MAIN_SPOT_PTR",
 						cooldown_t = 0.45,
+						exposure = { { 223, 0.65, 0.66, 1, 0 } },
 						intensity_max = 750,
 						movable = true,
 						power_up_t = 0.9,
@@ -1529,6 +1912,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						color = { 255, 201, 125, 0.12 },
 						connector = "RESERV_SPOT_PTR",
 						cooldown_t = 0.45,
+						exposure = { { 213, 0.65, 0.66, 1, 0 } },
 						intensity_max = 750,
 						movable = true,
 						power_up_t = 0.9,
@@ -1539,10 +1923,32 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		},
 		typename = "collection"
 	},
-	main_gear_pos = { -1, -2.009, 1.352 },
-	main_gear_wheel_diameter = 0.972,
+	main_gear_amortizer_direct_stroke = 0,
+	main_gear_amortizer_normal_weight_stroke = -0.144,
+	main_gear_amortizer_reversal_stroke = -0.41,
+	main_gear_pos = { -0.55, -2.2, 1.262 },
+	main_gear_wheel_diameter = 0.82,
 	mapclasskey = "P0091000025",
 	mechanimations = {
+		CrewLadder = { {
+				Sequence = { {
+						C = { { "Arg", 323, "from", 0, "to", 0.5473, "in", 1.25 } }
+					}, {
+						C = { { "Sleep", "for", 1.5 } }
+					}, {
+						C = { { "Arg", 323, "from", 0.5473, "to", 1, "in", 0.35 } }
+					} },
+				Transition = { "Dismantle", "Erect" }
+			}, {
+				Sequence = { {
+						C = { { "Arg", 323, "to", 0.03, "in", 2.2 } }
+					}, {
+						C = { { "Sleep", "for", 0.8 } }
+					}, {
+						C = { { "Arg", 323, "from", 0.03, "to", 0, "in", 0.21 } }
+					} },
+				Transition = { "Erect", "Dismantle" }
+			} },
 		Door0 = { {
 				Flags = { "Reversible" },
 				Sequence = { {
@@ -1583,8 +1989,11 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				Transition = { "Any", "High" }
 			} }
 	},
-	nose_gear_pos = { 2.808, -2.15, 0 },
-	nose_gear_wheel_diameter = 0.754,
+	nose_gear_amortizer_direct_stroke = 0,
+	nose_gear_amortizer_normal_weight_stroke = -0.075,
+	nose_gear_amortizer_reversal_stroke = -0.22,
+	nose_gear_pos = { 2.98, -2.38, 0 },
+	nose_gear_wheel_diameter = 0.68,
 	passivCounterm = {
 		CMDS_Edit = true,
 		SingleChargeTotal = 256,
@@ -1602,6 +2011,24 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	pylons_enumeration = { 1, 10, 2, 9, 3, 8, 4, 7, 5, 6 },
 	radar_can_see_ground = false,
 	range = 1250,
+	shape_table_data = { {
+			classname = "lLandPlane",
+			desrt = "su-25_crash",
+			file = "su-25",
+			fire = { 300, 2 },
+			index = "Redacted",
+			life = 32,
+			name = "su-25",
+			positioning = "BYNORMAL",
+			username = "Su-25",
+			vis = 3
+		}, {
+			classname = "lLandPlane",
+			file = "su-25_crash",
+			fire = { 0, 1 },
+			name = "su-25_crash",
+			positioning = "BYNORMAL"
+		} },
 	stores_number = 10,
 	swapped_names = true,
 	tand_gear_max = 0.577,

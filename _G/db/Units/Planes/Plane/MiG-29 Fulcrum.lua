@@ -2215,6 +2215,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			bailout_arg = -1,
 			canopy_pos = { 4.338, 1.188, 0 },
 			drop_canopy_name = 352,
+			drop_parachute_name = "pilot_mig29_parachute",
 			ejection_seat_name = 351,
 			pilot_name = 353,
 			pos = { 4.64, 0.76, 0.01 },

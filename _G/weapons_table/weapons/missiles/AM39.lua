@@ -2,7 +2,6 @@ _G["weapons_table"]["weapons"]["missiles"]["AM39"] = {
 	Reflection = 0.08,
 	_file = "./CoreMods/aircraft/Mirage-F1/Weapons.lua",
 	_origin = "Mirage F1 Assets by Aerges",
-	_unique_resource_name = "weapons.missiles.AM39",
 	add_attributes = { "Cruise missiles", "Anti-Ship missiles", "Air" },
 	caliber = 0.35,
 	client = {

@@ -77,10 +77,10 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 	Gamma_max = 0.35,
 	Height = 40,
 	HelicopterSpawnTerminal = { {
-			Points = { { { -38.5, 10.7, -3.5 }, 0 } },
+			Points = { { <1>{ -76, 11, 3.5 }, 0 } },
 			TerminalIdx = 1
 		}, {
-			Points = { { { -76, 11, 3.5 }, 0 } },
+			Points = { { <2>{ -38.5, 10.7, -3.5 }, 0 } },
 			TerminalIdx = 2
 		},
 		TerminalNumber = 2
@@ -92,7 +92,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 			offset = { -21, 20.5, 0, 180, 0 }
 		}
 	},
-	Landing_Point = { -76, 11, 3.5 },
+	Landing_Point = <table 1>,
 	Length = 210,
 	MaxSpeed = 45.99972,
 	Name = "Type 071 Amphibious Transport Dock",
@@ -104,7 +104,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 	RCS = 400000,
 	R_min = 665.8,
 	Rate = 3000,
-	RunWays = { { { -76.5, 10.7, 3.5 }, 0, 5, 14, 0, 2.5, 2.8, 3, 3, 3.2, 3.5 }, { { -38.5, 10.7, -3.5 }, 0, 5, 14, 0, 2.5, 2.8, 3, 3, 3.2, 3.5 }, { { -76, 11, 3.5 }, 0, 5, 14, 0, 2.5, 2.8, 3, 3, 3.2, 3.5 },
+	RunWays = { { <table 1>, 0, 5, 14, 0, 2.5, 2.8, 3, 3, 3.2, 3.5 }, { <table 1>, 0, 2, 14, 0, 2.5, 2.8, 3, 3, 3.2, 3.5 }, { <table 2>, 0, 2, 14, 0, 2.5, 2.8, 3, 3, 3.2, 3.5 },
 		RunwaysNumber = 3
 	},
 	Sensors = {
@@ -457,7 +457,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 		turret_azimuth = { {} },
 		turret_elevation = { {} }
 	},
-	attribute = { 3, 12, 12, "Redacted", "Aircraft Carriers", "RADAR_BAND1_FOR_ARM", "RADAR_BAND2_FOR_ARM", "DetectionByAWACS", "Straight_in_approach_type", "NO_SAM", "Armed Ship", "HelicopterCarrier", "AircraftCarrier", "AircraftCarrier With Tramplin", "Naval", "All", "Ships", "Armed ships", "Armed Air Defence", "HeavyArmoredUnits", "Heavy armed ships" },
+	attribute = { 3, 12, 12, "Redacted", "Aircraft Carriers", "HelicopterCarrier", "RADAR_BAND1_FOR_ARM", "RADAR_BAND2_FOR_ARM", "DetectionByAWACS", "Straight_in_approach_type", "NO_SAM", "Armed Ship", "AircraftCarrier", "AircraftCarrier With Tramplin", "Naval", "All", "Ships", "Armed ships", "Armed Air Defence", "HeavyArmoredUnits", "Heavy armed ships" },
 	chassis = {},
 	deck_crew = { {
 			pos = { -75.343, 10.54, 11.009 },
@@ -509,6 +509,7 @@ _G["db"]["Units"]["Ships"]["Ship"]["#Index"] = {
 	snd = {},
 	speedup = 0.119249,
 	swapped_names = true,
+	tags = { "Carrier" },
 	type = "Type_071",
 	visual = {
 		shape = "071",

@@ -1257,6 +1257,8 @@ _G["db"]["Countries"]["#Index"] = {
 				}, {
 					Name = "l118"
 				}, {
+					Name = "l118_unfolded"
+				}, {
 					Name = "gbu_43b_airdrop",
 					in_service = 0,
 					out_of_service = 40000
@@ -1333,8 +1335,6 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "L118_Unit"
 				}, {
 					Name = "tacr2a"
-				}, {
-					Name = "LARC-V"
 				}, {
 					Name = "ES44AH"
 				}, {
@@ -2457,6 +2457,10 @@ _G["db"]["Countries"]["#Index"] = {
 					out_of_service = 40000
 				}, {
 					Name = "LAV-25",
+					in_service = 0,
+					out_of_service = 40000
+				}, {
+					Name = "LARC-V",
 					in_service = 0,
 					out_of_service = 40000
 				}, {
@@ -4028,6 +4032,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "HarborTug"
 				}, {
 					Name = "Ship_Tilde_Supply"
+				}, {
+					Name = "type23frigate"
 				}, {
 					Name = "Uboat_VIIC",
 					in_service = 0,

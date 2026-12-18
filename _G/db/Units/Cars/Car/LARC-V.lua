@@ -3,6 +3,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		azimuth = {},
 		elevation = {}
 	},
+	Countries = { "USA", "Australia", "Germany", "Argentina", "Philippines", "Portugal" },
 	DetectionRange = 500,
 	DisplayName = "Truck LARC-V",
 	MaxSpeed = 50.4,
@@ -56,7 +57,7 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		move_vol = { {}, {}, {} }
 	},
 	swapped_names = true,
-	tags = { "Armor", "APC" },
+	tags = { "Unarmed", "APC" },
 	type = "LARC-V",
 	visual = {
 		fire_pos = { 0, 0, 0 },

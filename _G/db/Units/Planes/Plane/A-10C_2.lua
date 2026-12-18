@@ -22,6 +22,29 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				} },
 			wCtrl = 150
 		}, {
+			arg = 554,
+			control = "comboList",
+			defValue = 0,
+			id = "PilotGender",
+			label = "Pilot Gender",
+			values = { {
+					dispName = "Male",
+					id = 0,
+					value = 0
+				}, {
+					dispName = "Female",
+					id = 1,
+					value = 1
+				} },
+			wCtrl = 150
+		}, {
+			arg = 389,
+			control = "checkbox",
+			defValue = false,
+			id = "AirRefuelingProbeAdapter",
+			label = "Probe Refueling Adapter (PRA)",
+			weightWhenOn = 45
+		}, {
 			control = "label",
 			id = "datalink_Label",
 			label = "DATALINK",

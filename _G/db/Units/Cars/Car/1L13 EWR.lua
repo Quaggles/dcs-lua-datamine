@@ -1,11 +1,15 @@
 _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
+	CanopyGeometry = {
+		azimuth = {},
+		elevation = {}
+	},
 	CustomAimPoint = { 0, 1.5, 0 },
 	DetectionRange = 300000,
 	DisplayName = "EWR 1L13",
 	DisplayNameShort = "EWR13",
 	EWR = true,
 	IR_emission_coeff = 0.07,
-	MaxSpeed = 0,
+	MaxSpeed = 74.99988,
 	Name = "EWR 1L13",
 	Rate = 100,
 	Sensors = {
@@ -163,14 +167,59 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 			omegaZ = 1,
 			pos = { 0, 10, 0 }
 		},
+		fire_on_march = false,
 		maxTargetDetectionRange = 300000,
-		radar_rotation_type = 0,
+		radar_rotation_type = 1,
 		radar_type = 105,
 		searchRadarFrequencies = { { 180000000, 220000000 } }
 	},
 	Waypoint_Custom_Panel = true,
 	animation_arguments = {
-		locator_rotation = 11
+		alarm_state_sequence = { { 2, { {
+						endTime = 30,
+						startTime = 0
+					}, {
+						endTime = 300,
+						endVal = 1,
+						startTime = 30,
+						startVal = 1
+					} } }, { 3, { {
+						endTime = 60,
+						endVal = 0,
+						startTime = 0,
+						startVal = 0
+					}, {
+						endTime = 260,
+						endVal = 1,
+						startTime = 60,
+						startVal = 0
+					}, {
+						endTime = 300,
+						endVal = 1,
+						startTime = 260,
+						startVal = 1
+					} } }, { 4, { {
+						endTime = 20,
+						startTime = 0
+					}, {
+						endTime = 30,
+						leveling = true,
+						startTime = 20
+					}, {
+						endTime = 300,
+						endVal = 1,
+						startTime = 30,
+						startVal = 1
+					} } }, { 50, { {
+						endTime = 0.1,
+						endVal = 1,
+						startTime = 0,
+						startVal = 0
+					} } },
+			totalDuration = 300
+		},
+		locator_rotation = 0,
+		transportaionStateArgsAndVals = { {}, {} }
 	},
 	armour_scheme = {
 		hull_azimuth = { {} },
@@ -181,23 +230,38 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 	attribute = { 2, 16, 101, "Redacted", "EWR", "NonAndLightArmoredUnits", "NonArmoredUnits", "Air Defence", "All", "Ground Units", "Vehicles", "Ground vehicles", "Air Defence vehicles" },
 	category = "Air Defence",
 	chassis = {},
+	defaultStartAlarmState = 2,
 	enablePlayerCanDrive = false,
+	encyclopediaAnimation = {
+		args = {
+			[0] = 0.113,
+			[2] = 1,
+			[3] = 1,
+			[50] = 1
+		}
+	},
 	mapclasskey = "P0091000036",
-	maxDeviationPitch = 0.017453292519943,
-	maxDeviationRoll = 0.017453292519943,
-	radar_rotation_period = -18,
+	maxDeviationPitch = 0.087266462599716,
+	maxDeviationRoll = 0.087266462599716,
+	radar_rotation_period = 10,
 	sensor = {
-		height = 39,
+		height = 6,
 		max_alt_finding_target = 30000,
 		max_range_finding_target = 300000,
 		min_range_finding_target = 0
 	},
 	snd = {
+		engine_pitch = { {}, {}, {} },
+		engine_vol_a = { {}, {}, {} },
+		engine_vol_v = { {}, {}, {} },
+		move_pitch = { {}, {} },
+		move_vol = { {}, {}, {} },
 		radarRotation = "GndTech/RadarRotation"
 	},
 	swapped_names = true,
 	tags = { "Air Defence", "EW Radar" },
 	type = "1L13 EWR",
+	verticalDeviationCompensationPeriod = 10,
 	visual = {
 		IR = {
 			coeffs = { { 0.035, 0.0012 }, { 0.0069, 0.0036, 4.8 }, { 0.31, 0.0044, 1.425 }, { 0.01, 0.0017 }, { 0.2, 0.0002 } }
@@ -209,6 +273,6 @@ _G["db"]["Units"]["Cars"]["Car"]["#Index"] = {
 		max_time_agony = 100,
 		min_time_agony = 5,
 		shape = "1l13",
-		shape_dstr = "Ural-375_p_1"
+		shape_dstr = "1l13_p_1"
 	}
 }

@@ -15,6 +15,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				} },
 			wCtrl = 150
 		}, {
+			control = "checkbox",
+			defValue = true,
+			id = "AllowJHMCS",
+			label = "Allow JHMCS",
+			needReCreate = true,
+			playerOnly = true
+		}, {
 			arg = 509,
 			control = "comboList",
 			defValue = 1,
@@ -26,6 +33,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					id = 0,
 					value = 0.5
 				}, {
+					condition = { "AllowJHMCS", true },
 					dispName = "JHMCS",
 					id = 1,
 					value = 0
@@ -2557,6 +2565,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	thrust_sum_ab = 13160,
 	thrust_sum_max = 8054,
 	type = "F-16C_50",
+	visualIR = {
+		coeffs = { { 0.02, 0.01, 1, 0 }, { 0.1, 0.01, 1, -0.1 }, { 0.003, 0.05, 1, 0 }, { 0.01, 0.02, 4, 0.1 } }
+	},
 	wing_area = 28,
 	wing_span = 9.45,
 	wing_tip_pos = { -2.704, 0.307, 4.649 }

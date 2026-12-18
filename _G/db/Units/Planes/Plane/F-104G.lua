@@ -36,15 +36,18 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		},
 		[9] = {
 			args = { 154 },
-			critical_damage = 3
+			critical_damage = 3,
+			deps_cells = { 84 }
 		},
 		[10] = {
 			args = { 153 },
-			critical_damage = 3
+			critical_damage = 3,
+			deps_cells = { 85 }
 		},
 		[11] = {
 			args = { 166 },
-			critical_damage = 2
+			critical_damage = 2,
+			deps_cells = { 84, 85, 44, 98, 40, 42, 54, 49, 50, 51, 52 }
 		},
 		[15] = {
 			critical_damage = 3
@@ -63,12 +66,12 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		[23] = {
 			args = { 223 },
 			critical_damage = 2,
-			deps_cells = { 33, 86 }
+			deps_cells = { 33, 86, 25 }
 		},
 		[24] = {
 			args = { 213 },
 			critical_damage = 2,
-			deps_cells = { 34, 89 }
+			deps_cells = { 34, 89, 26 }
 		},
 		[25] = {
 			args = { 226 },
@@ -130,7 +133,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			deps_cells = { 40 }
 		},
 		[49] = {
-			args = { 239 },
+			args = { 240 },
 			critical_damage = 1
 		},
 		[50] = {
@@ -138,7 +141,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			critical_damage = 1
 		},
 		[51] = {
-			args = { 240 },
+			args = { 239 },
 			critical_damage = 2,
 			deps_cells = { 49 }
 		},
@@ -179,7 +182,8 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		},
 		[82] = {
 			args = { 152 },
-			critical_damage = 4
+			critical_damage = 4,
+			deps_cells = { 84, 85 }
 		},
 		[83] = {
 			args = { 135 },
@@ -1491,6 +1495,10 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					arg_value = 0.15,
 					attach_point_position = { 0, 0, 0 }
 				}, {
+					CLSID = "{08164777-5E9C-4B08-B48E-5AA7AFB246E2}",
+					arg_value = 0.15,
+					attach_point_position = { 0, 0, 0 }
+				}, {
 					CLSID = "{LAU68_FFAR_WP156}",
 					arg_value = 0.1,
 					attach_point_position = { 0, 0, 0 }
@@ -1510,10 +1518,6 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					arg_value = 0.1,
 					attach_point_position = { 0, 0, 0 }
 				}, {
-					arg_value = 0.1,
-					attach_point_position = { 0, 0, 0 }
-				}, {
-					CLSID = "{F3EFE0AB-E91A-42D8-9CA2-B63C91ED570A}",
 					arg_value = 0.1,
 					attach_point_position = { 0, 0, 0 }
 				}, {
@@ -1588,6 +1592,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				}, {
 					CLSID = "{ADD3FAE1-EBF6-4EF9-8EFC-B36B5DDF1E6B}",
 					arg_value = 0.15
+				}, {
+					CLSID = "{08164777-5E9C-4B08-B48E-5AA7AFB246E2}",
+					arg_value = 0.15
 				} },
 			Number = 4,
 			Order = 4,
@@ -1657,6 +1664,10 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					arg_value = 0.15,
 					attach_point_position = { 0, 0, 0 }
 				}, {
+					CLSID = "{08164777-5E9C-4B08-B48E-5AA7AFB246E2}",
+					arg_value = 0.15,
+					attach_point_position = { 0, 0, 0 }
+				}, {
 					CLSID = "{LAU68_FFAR_WP156}",
 					arg_value = 0.1,
 					attach_point_position = { 0, 0, 0 }
@@ -1676,10 +1687,6 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					arg_value = 0.1,
 					attach_point_position = { 0, 0, 0 }
 				}, {
-					arg_value = 0.1,
-					attach_point_position = { 0, 0, 0 }
-				}, {
-					CLSID = "{F3EFE0AB-E91A-42D8-9CA2-B63C91ED570A}",
 					arg_value = 0.1,
 					attach_point_position = { 0, 0, 0 }
 				}, {
@@ -1866,14 +1873,14 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		} },
 	engines_count = 1,
 	engines_nozzles = { {
-			afterburner_circles_count = 0,
-			afterburner_circles_pos = { 0, 0 },
-			afterburner_circles_scale = 0,
+			afterburner_circles_count = 8,
+			afterburner_circles_pos = { 0.05, 0.8 },
+			afterburner_circles_scale = 1,
 			afterburner_effect_texture = "afterburner_f-16c",
 			diameter = 1,
 			elevation = 3,
-			exhaust_length_ab = 0,
-			exhaust_length_ab_K = 0,
+			exhaust_length_ab = 11,
+			exhaust_length_ab_K = 0.8,
 			pos = { -6.385, 0.339, 0 },
 			smokiness_level = 0.55
 		} },
@@ -1889,9 +1896,24 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	lights_data = {
 		lights = { {
 				lights = { {
-						argument = 194,
-						period = 1.333,
+						argument = 190,
+						period = 1.5,
 						phase_shift = 0,
+						typename = "argnatostrobelight"
+					}, {
+						argument = 191,
+						period = 1.5,
+						phase_shift = 0,
+						typename = "argnatostrobelight"
+					}, {
+						argument = 192,
+						period = 1.5,
+						phase_shift = 0.75,
+						typename = "argnatostrobelight"
+					}, {
+						argument = 193,
+						period = 1.5,
+						phase_shift = 0.75,
 						typename = "argnatostrobelight"
 					} },
 				typename = "collection"
@@ -1910,6 +1932,24 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			},
 			[4] = {
 				lights = { {
+						argument = 190,
+						typename = "argumentlight"
+					}, {
+						argument = 191,
+						typename = "argumentlight"
+					}, {
+						argument = 192,
+						typename = "argumentlight"
+					}, {
+						argument = 193,
+						typename = "argumentlight"
+					}, {
+						argument = 195,
+						typename = "argumentlight"
+					}, {
+						argument = 197,
+						typename = "argumentlight"
+					}, {
 						argument = 200,
 						typename = "argumentlight"
 					}, {
@@ -1945,6 +1985,46 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 						typename = "argumentlight"
 					} },
 				typename = "collection"
+			},
+			[6] = {
+				lights = { {
+						argument = 209,
+						typename = "spotlight"
+					} },
+				typename = "collection"
+			},
+			[7] = {
+				lights = { {
+						flood_light_argument = 194,
+						period = 0.375,
+						range = 0,
+						rotary_assembly_argument = 194,
+						typename = "RotatingBeacon"
+					}, {
+						flood_light_argument = 196,
+						period = 0.375,
+						phase_shift = 0.188,
+						range = 0,
+						rotary_assembly_argument = 196,
+						typename = "RotatingBeacon"
+					} },
+				typename = "collection"
+			},
+			[9] = {
+				lights = { {
+						argument = 1053,
+						typename = "argumentLight"
+					}, {
+						argument = 1054,
+						typename = "argumentLight"
+					}, {
+						argument = 1055,
+						typename = "argumentLight"
+					}, {
+						argument = 1056,
+						typename = "argumentLight"
+					} },
+				typename = "collection"
 			}
 		},
 		typename = "collection"
@@ -1972,7 +2052,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				Transition = { "Open", "Close" }
 			} }
 	},
-	net_animation = { 11, 12, 13, 14, 15, 16, 18, 23, 29, 35, 36, 37, 38, 69, 75, 83, 86, 90, 115, 116, 117, 120, 123, 126, 127, 128, 129, 149, 182, 184, 190, 191, 201, 209, 282, 283, 284, 285, 308, 309, 310, 311, 312, 313, 314, 338, 339, 340, 341, 427, 705, 750, 751, 752, 753, 754, 755, 780, 781, 782, 802, 803, 845, 905, 911, 920, 924, 925, 926, 970, 971, 972, 973, 974, 975 },
+	net_animation = { 11, 12, 13, 14, 15, 16, 18, 23, 29, 35, 36, 37, 38, 69, 75, 83, 86, 90, 115, 116, 117, 120, 123, 126, 127, 128, 129, 149, 182, 184, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 208, 209, 210, 282, 283, 284, 285, 308, 309, 310, 311, 312, 313, 314, 338, 339, 340, 341, 427, 705, 750, 751, 752, 753, 754, 755, 780, 781, 782, 802, 803, 845, 905, 911, 920, 924, 925, 926, 970, 971, 972, 973, 974, 975 },
 	nose_gear_amortizer_direct_stroke = 0,
 	nose_gear_amortizer_normal_weight_stroke = -0.081375,
 	nose_gear_amortizer_reversal_stroke = -0.155,

@@ -15,7 +15,7 @@ _G["launcher"]["DIS_LD-10_DUAL_R"] = {
 		} },
 	JettisonSubmunitionOnly = true,
 	Picture = "pl12.png",
-	Weight = 558,
+	Weight = 528,
 	_file = "./CoreMods/aircraft/ChinaAssetPack/Entries/Loadouts/mils_ld10.lua",
 	_origin = "China Asset Pack by Deka Ironwork Simulations and Eagle Dynamics",
 	attribute = { 4, 4, 32, "Redacted" },

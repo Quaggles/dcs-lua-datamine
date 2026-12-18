@@ -902,6 +902,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 	_origin_flyable = "MiG-29 Fulcrum by Eagle Dynamics",
 	attribute = { 1, 1, 1, "Redacted", "Fighters", "All", "NonAndLightArmoredUnits", "NonArmoredUnits", "Air", "Planes", "Battle airplanes" },
 	average_fuel_consumption = 0.2743,
+	bage = "dxgui/images/bage_FC.png",
 	bank_angle_max = 60,
 	bigParkingRamp = false,
 	brakeshute_name = 4,

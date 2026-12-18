@@ -6,21 +6,17 @@ _G["launcher"]["{5A1AC2B4-CA4B-4D09-A1AF-AC52FBC4B60B}"] = {
 	Elements = { {
 			ShapeName = "MBD-2-67U"
 		}, {
-			Position = { -0.595, -0.088, -0.107 },
-			Rotation = { 35, 0, 0 },
-			ShapeName = "FAB-100"
+			ShapeName = "FAB-100",
+			connector_name = "fab_100_003"
 		}, {
-			Position = { 0.701, -0.088, 0.107 },
-			Rotation = { -35, 0, 0 },
-			ShapeName = "FAB-100"
+			ShapeName = "FAB-100",
+			connector_name = "fab_100_001"
 		}, {
-			Position = { -0.595, -0.088, 0.107 },
-			Rotation = { -35, 0, 0 },
-			ShapeName = "FAB-100"
+			ShapeName = "FAB-100",
+			connector_name = "fab_100_004"
 		}, {
-			Position = { 0.701, -0.088, -0.107 },
-			Rotation = { 35, 0, 0 },
-			ShapeName = "FAB-100"
+			ShapeName = "FAB-100",
+			connector_name = "fab_100_002"
 		} },
 	Picture = "rus_FAB-100.png",
 	PictureBlendColor = "0xffffffff",

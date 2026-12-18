@@ -625,6 +625,46 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			enable = false,
 			hh = 0,
+			id = "Devices/Hydraulics/Flap Actuator Left",
+			label = "Hydraulics: Flap Actuator Left Failure",
+			mm = 0,
+			mmint = 1,
+			prob = 100
+		}, {
+			enable = false,
+			hh = 0,
+			id = "Devices/Hydraulics/Flap Actuator Right",
+			label = "Hydraulics: Flap Actuator Right Failure",
+			mm = 0,
+			mmint = 1,
+			prob = 100
+		}, {
+			enable = false,
+			hh = 0,
+			id = "Devices/Hydraulics/Utility Leak",
+			label = "Hydraulics: Utility Leak",
+			mm = 0,
+			mmint = 1,
+			prob = 100
+		}, {
+			enable = false,
+			hh = 0,
+			id = "Devices/Hydraulics/Flight 1 Leak",
+			label = "Hydraulics: Flight 1 Leak",
+			mm = 0,
+			mmint = 1,
+			prob = 100
+		}, {
+			enable = false,
+			hh = 0,
+			id = "Devices/Hydraulics/Flight 2 Leak",
+			label = "Hydraulics: Flight 2 Leak",
+			mm = 0,
+			mmint = 1,
+			prob = 100
+		}, {
+			enable = false,
+			hh = 0,
 			id = "Devices/J4Compass",
 			label = "J4 Compass: Total Failure",
 			mm = 0,

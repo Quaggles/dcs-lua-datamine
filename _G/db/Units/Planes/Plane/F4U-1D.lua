@@ -361,6 +361,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 			args = { 254 },
 			critical_damage = 2
 		},
+		[98] = {
+			critical_damage = 10
+		},
 		[99] = {
 			args = { 147 },
 			critical_damage = 10

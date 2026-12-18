@@ -90,7 +90,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			arg = 1013,
 			control = "comboList",
-			defValue = 8,
+			defValue = 9,
 			id = "F4U_CW_number_1",
 			label = "1st number",
 			values = { {
@@ -137,7 +137,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			arg = 1012,
 			control = "comboList",
-			defValue = 5,
+			defValue = 9,
 			id = "F4U_CW_number_2",
 			label = "2nd number",
 			values = { {
@@ -184,7 +184,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		}, {
 			arg = 1011,
 			control = "comboList",
-			defValue = 7,
+			defValue = 1,
 			id = "F4U_CW_number_3",
 			label = "3rd number",
 			values = { {
@@ -506,6 +506,9 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 		[97] = {
 			args = { 254 },
 			critical_damage = 2
+		},
+		[98] = {
+			critical_damage = 10
 		},
 		[99] = {
 			args = { 147 },

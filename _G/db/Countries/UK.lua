@@ -200,6 +200,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "M92_10Ft_Container"
 				}, {
 					Name = "l118"
+				}, {
+					Name = "l118_unfolded"
 				} }
 		},
 		Cars = {
@@ -455,8 +457,6 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "L118_Unit"
 				}, {
 					Name = "tacr2a"
-				}, {
-					Name = "LARC-V"
 				}, {
 					Name = "M4_Sherman"
 				}, {
@@ -1378,6 +1378,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "ara_vdm"
 				}, {
 					Name = "atconveyor"
+				}, {
+					Name = "type23frigate"
 				}, {
 					Name = "USS_Samuel_Chase"
 				}, {

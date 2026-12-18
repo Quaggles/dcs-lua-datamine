@@ -29,6 +29,13 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 				} },
 			wCtrl = 150
 		}, {
+			control = "checkbox",
+			defValue = true,
+			id = "AllowJHMCS",
+			label = "Allow JHMCS",
+			needReCreate = true,
+			playerOnly = true
+		}, {
 			arg = 509,
 			control = "comboList",
 			defValue = 1,
@@ -40,6 +47,7 @@ _G["db"]["Units"]["Planes"]["Plane"]["#Index"] = {
 					id = 0,
 					value = 0.5
 				}, {
+					condition = { "AllowJHMCS", true },
 					dispName = "JHMCS",
 					id = 1,
 					value = 0

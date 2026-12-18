@@ -1244,6 +1244,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "M92_10Ft_Container"
 				}, {
 					Name = "l118"
+				}, {
+					Name = "l118_unfolded"
 				} }
 		},
 		Cars = {
@@ -2780,6 +2782,8 @@ _G["db"]["Countries"]["#Index"] = {
 					Name = "Ship_Tilde_Supply"
 				}, {
 					Name = "santafe"
+				}, {
+					Name = "type23frigate"
 				}, {
 					Name = "Forrestal"
 				} }
